@@ -1598,9 +1598,19 @@
 		8: "Large (normal)"
 		16: "Start Silent"
 		32: "Not looping"
+		128: "Respect Trigger State"
 	]
 	volume(integer) : "Volume" : 1
 	message(string) : "Ambient Sound"
+]
+
+@PointClass base(SpawnLimits, Target) = trigger_gameover : "Trigger at Game Over"
+[
+	triggerstate(choices) : "Trigger State" : 0 =
+	[
+		0 : "On"
+		1 : "Off"
+	]
 ]
 
 @PointClass base(SpawnLimits, Targetname) = trigger_atroundend : "Trigger at End of Round"
