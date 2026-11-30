@@ -1,0 +1,8 @@
+{
+    "gameplay": {
+        "powerups": {
+            "powerup_fire_sale": { "enabled": true },
+            "powerup_death_machine": { "enabled": true }
+        }
+    }
+}

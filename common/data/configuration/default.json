@@ -8,7 +8,7 @@
 
         "perksacola": 
         {
-            "perk_purchase_limit": 8,
+            "perk_purchase_limit": 9,
             "perk_quickrevive_health_regeneration_multiplier": 1,
             "perk_juggernog_player_health": 160,
             "perk_speedcola_accelerates_barricade_repair": true,
@@ -123,6 +123,47 @@
                 "show_toast": false,
                 "model": "models/pu/perkbottle!.mdl",
                 "voiceover": ""
+            },
+
+            "powerup_fire_sale":
+            {
+                "enabled": false,
+                "chance_to_allow_in_rotation": 1,
+                "disabled_before_round": 0,
+                "mystery_box_move_requirement": 1,
+                "duration": 30,
+                "box_cost": 10,
+                "toast": "Fire Sale!",
+                "show_toast": false,
+                "model": "models/pu/firesale!.mdl",
+                "voiceover": "sounds/pu/fire_sale.wav",
+                "music": "sounds/pu/sale.wav"
+            },
+
+            "powerup_bonfire_sale":
+            {
+                "enabled": false,
+                "chance_to_allow_in_rotation": 0,
+                "disabled_before_round": 0,
+                "duration": 30,
+                "packapunch_cost": 1000,
+                "toast": "Bonfire Sale!",
+                "show_toast": false,
+                "model": "models/pu/bonfiresale!.mdl",
+                "voiceover": "sounds/pu/fire_sale.wav"
+            },
+
+            "powerup_death_machine":
+            {
+                "enabled": false,
+                "chance_to_allow_in_rotation": 1,
+                "disabled_before_round": 0,
+                "power_or_quick_revive_required": true,
+                "duration": 30,
+                "toast": "Death Machine!",
+                "show_toast": false,
+                "model": "models/pu/deathmachine!.mdl",
+                "voiceover": "sounds/pu/death_machine.wav"
             },
 
             "powerup_bonus_points":
@@ -247,6 +288,7 @@
         "rounds":
         {
             "delay_between_rounds": 10,
+            "game_over_duration": 37,
             "ai_spawn_delay_reduction_multiplier": 1,
 
             "sounds":
@@ -278,7 +320,8 @@
                 "staminup": "gfx/hud/default/perks/stamin",
                 "flopper": "gfx/hud/default/perks/flopper",
                 "deadshot": "gfx/hud/default/perks/dead",
-                "mulekick": "gfx/hud/default/perks/mule"
+                "mulekick": "gfx/hud/default/perks/mule",
+                "electric_cherry": "gfx/hud/default/perks/cherry"
             }
         },
 
@@ -287,7 +330,10 @@
             "graphics":
             {
                 "insta_kill": "gfx/hud/default/powerups/in_kill",
-                "double_points": "gfx/hud/default/powerups/2x"
+                "double_points": "gfx/hud/default/powerups/2x",
+                "fire_sale": "gfx/hud/default/powerups/fire_sale",
+                "bonfire_sale": "gfx/hud/default/powerups/bonfire_sale",
+                "death_machine": "gfx/hud/default/powerups/death_machine"
             }
         },
 
@@ -331,7 +377,10 @@
             {
                 "dpad": "gfx/hud/default/equipment/dpad",
                 "grenade": "gfx/hud/default/equipment/frag",
-                "bouncing_betty": "gfx/hud/default/equipment/betty"
+                "bouncing_betty": "gfx/hud/default/equipment/betty",
+                "monkey_bomb": "gfx/hud/default/equipment/monkey",
+                "sticky_bomb": "gfx/hud/default/equipment/sticky",
+                "underbarrel": "gfx/hud/default/equipment/underbarrel"
             }
         },
 

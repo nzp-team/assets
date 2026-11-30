@@ -9046,7 +9046,7 @@
 "origin" "-872 -646 424"
 "angle" "320"
 "tune" "sounds/radios/warehouse/00.wav"
-"spawnflags" "1"
+"spawnflags" "3"
 }
 // entity 363
 {
@@ -9054,7 +9054,7 @@
 "origin" "-750 -276 313"
 "angles" "0 110 -90"
 "tune" "sounds/radios/warehouse/02.wav"
-"spawnflags" "1"
+"spawnflags" "3"
 }
 // entity 364
 {
@@ -9062,7 +9062,7 @@
 "origin" "-1801 457 424"
 "angles" "2 -68 -1"
 "tune" "sounds/radios/warehouse/01.wav"
-"spawnflags" "1"
+"spawnflags" "3"
 }
 // entity 365
 {

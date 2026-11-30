@@ -1,0 +1,27 @@
+{
+  "groups": {
+    "switch_parts": { "capacity": 0, "swap": true, "shared": true }
+  },
+  "parts": {
+    "handle": { "group": "switch_parts", "name": "Handle", "model": "models/machines/hl_scale/power_handle.mdl" },
+    "case": { "group": "switch_parts", "name": "Case", "model": "models/machines/hl_scale/power_switch.mdl" },
+    "zombie_arm": { "group": "switch_parts", "name": "Zombie Arm", "model": "models/props/severed_hand.mdl" }
+  },
+  "recipes": {
+    "switch": {
+      "require_all": true,
+      "name": "Power Switch",
+      "parts": ["handle", "case", "zombie_arm"],
+      "target": "switch_built"
+    }
+  },
+  "entries": [{
+    "category": "Recipes",
+    "name": "Power Switch",
+    "cells": [
+      { "part": "handle", "icon": "gfx/inventory/default/power_switch/handle" },
+      { "part": "case", "icon": "gfx/inventory/default/power_switch/case" },
+      { "part": "zombie_arm", "icon": "gfx/inventory/default/power_switch/hand" }
+    ]
+  }]
+}

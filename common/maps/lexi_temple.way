@@ -885,7 +885,7 @@ target8 =
 
 Waypoint
 {
-origin = '1070 464 336'
+origin = '1024 424 336'
 id = 60
 special = 
 target = 59

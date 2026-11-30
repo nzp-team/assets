@@ -4900,6 +4900,84 @@
 }
 // entity 69
 {
+"classname" "buy_weapon"
+"cost" "250"
+"target" "sticky"
+"weapon" "63"
+"cost2" "130"
+"_tb_layer" "3"
+// brush 0
+{
+( 992 590 200 ) ( 992 542 176 ) ( 992 590 176 ) trigger [ -0 -1 0 0 ] [ 0 -0 -1 0 ] 0 1 1
+( 1000 538 200 ) ( 992 538 176 ) ( 992 538 200 ) trigger [ 1 -0 0 0 ] [ 0 -0 -1 0 ] 0 1 1
+( 992 590 176 ) ( 1000 542 176 ) ( 1000 590 176 ) trigger [ -1 0 0 0 ] [ -0 -1 -0 0 ] 0 1 1
+( 992 590 196 ) ( 1000 542 196 ) ( 992 542 196 ) trigger [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 992 566 200 ) ( 1000 566 176 ) ( 1000 566 200 ) trigger [ -1 -0 0 0 ] [ -0 0 -1 0 ] 0 1 1
+( 1000 590 200 ) ( 1000 542 176 ) ( 1000 542 200 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+}
+// entity 70
+{
+"classname" "func_detail"
+"zhlt_noclip" "1"
+"_tb_layer" "3"
+// brush 0
+{
+( 992 532 200 ) ( 992 580 176 ) ( 992 580 200 ) null [ 0 -1 0 0 ] [ -0 -0 -1 0 ] 0 1 1
+( 1001 542 200 ) ( 993 542 176 ) ( 993 542 200 ) 4all_crate_w2 [ -1 0 0 -30 ] [ 0 -2.220446049250313e-16 1 -84 ] 0 1 1
+( 993 541 177 ) ( 992 543 179 ) ( 864 543 179 ) null [ -1 0 0 0 ] [ -0 -0.7071067811865476 -0.7071067811865476 0 ] 0 1 1
+( 993 547 197 ) ( 993 545 199 ) ( 865 545 199 ) null [ 1 0 0 0 ] [ 0 -0.7071067811865476 0.7071067811865476 0 ] 0 1 1
+( 1001 544 200 ) ( 993 544 200 ) ( 993 544 176 ) 4all_crate_w2 [ -1 0 0 -30 ] [ 0 -2.220446049250313e-16 1 -84 ] 0 1 1
+( 994 532 200 ) ( 994 580 200 ) ( 994 580 176 ) 4all_crate_w2 [ -2.220446049250313e-16 1 0 -32 ] [ -2.220446049250313e-16 -4.930380657631324e-32 1 -84 ] 0 1 1
+}
+// brush 1
+{
+( 992 530 206 ) ( 992 578 182 ) ( 992 578 206 ) null [ 0 -1 0 0 ] [ -0 -0 -1 0 ] 0 1 1
+( 993 540 204 ) ( 993 542 202 ) ( 865 542 202 ) null [ -1 0 -0 0 ] [ -0 -0.7071067811865476 0.7071067811865476 0 ] 0 1 1
+( 1001 530 200 ) ( 1001 578 200 ) ( 993 578 200 ) 4all_crate_w2 [ -1 0 0 -30 ] [ 0 -1 0 0 ] 270 1 1
+( 1001 530 202 ) ( 993 578 202 ) ( 1001 578 202 ) 4all_crate_w2 [ 1 0 -2.7755575615628914e-16 -100 ] [ 0 -1 0 0 ] 270 1 1
+( 993 568 208 ) ( 993 570 210 ) ( 865 570 210 ) null [ -1 0 0 0 ] [ -0 -0.7071067811865476 -0.7071067811865476 0 ] 0 1 1
+( 994 530 206 ) ( 994 578 206 ) ( 994 578 182 ) 4all_crate_w2 [ -2.220446049250313e-16 0 -1 -56 ] [ 0 -1 0 0 ] 270 1 1
+}
+// brush 2
+{
+( 992 528 200 ) ( 992 576 176 ) ( 992 576 200 ) null [ 0 -1 0 0 ] [ -0 -0 -1 0 ] 0 1 1
+( 1001 544 200 ) ( 993 544 176 ) ( 993 544 200 ) null [ 1 -0 0 0 ] [ 0 -0 -1 0 ] 0 1 1
+( 1001 528 180 ) ( 993 576 180 ) ( 993 528 180 ) null [ -1 0 0 0 ] [ -0 -1 -0 0 ] 0 1 1
+( 1001 528 200 ) ( 993 576 200 ) ( 1001 576 200 ) null [ 1 0 -0 0 ] [ 0 -1 -0 0 ] 0 1 1
+( 993 560 200 ) ( 1001 560 176 ) ( 1001 560 200 ) null [ -1 -0 0 0 ] [ -0 0 -1 0 ] 0 1 1
+( 993 528 200 ) ( 993 576 200 ) ( 993 576 176 ) 4all_crate_w2 [ 0 1 -0 0 ] [ 0 -0 -1 -16 ] 0 1 1
+}
+// brush 3
+{
+( 992 590 174 ) ( 992 542 198 ) ( 992 542 174 ) null [ 0 -1 0 0 ] [ -0 -0 -1 0 ] 0 1 1
+( 993 544 180 ) ( 993 542 178 ) ( 865 542 178 ) null [ 1 0 -0 0 ] [ 0 -0.7071067811865476 -0.7071067811865476 0 ] 0 1 1
+( 1001 590 178 ) ( 993 542 178 ) ( 1001 542 178 ) 4all_crate_w2 [ 1 0 2.7755575615628914e-16 -100 ] [ 0 -1 0 0 ] 0 1 1
+( 1001 590 180 ) ( 1001 542 180 ) ( 993 542 180 ) 4all_crate_w2 [ -1 0 0 -30 ] [ -0 -1 -0 0 ] 0 1 1
+( 993 572 168 ) ( 993 570 170 ) ( 865 570 170 ) null [ 1 0 0 0 ] [ 0 -0.7071067811865476 0.7071067811865476 0 ] 0 1 1
+( 994 590 174 ) ( 994 542 174 ) ( 994 542 198 ) 4all_crate_w2 [ -2.220446049250313e-16 0 1 -52 ] [ 0 -1 0 0 ] 0 1 1
+}
+// brush 4
+{
+( 992 572 172 ) ( 992 524 196 ) ( 992 524 172 ) null [ 0 -1 0 0 ] [ -0 -0 -1 0 ] 0 1 1
+( 1001 560 172 ) ( 993 560 172 ) ( 993 560 196 ) 4all_crate_w2 [ -1 0 0 -30 ] [ 0 -2.220446049250313e-16 -1 -124 ] 0 1 1
+( 993 561 179 ) ( 993 563 177 ) ( 865 563 177 ) null [ -1 0 -0 0 ] [ -0 -0.7071067811865476 0.7071067811865476 0 ] 0 1 1
+( 993 559 199 ) ( 992 557 197 ) ( 864 557 197 ) null [ 1 0 -0 0 ] [ 0 -0.7071067811865476 -0.7071067811865476 0 ] 0 1 1
+( 1001 562 172 ) ( 993 562 196 ) ( 993 562 172 ) 4all_crate_w2 [ -1 0 0 -30 ] [ 0 -2.220446049250313e-16 1 -84 ] 0 1 1
+( 994 572 172 ) ( 994 524 172 ) ( 994 524 196 ) 4all_crate_w2 [ -2.220446049250313e-16 -1 0 -80 ] [ 2.220446049250313e-16 -4.930380657631324e-32 -1 -124 ] 0 1 1
+}
+}
+// entity 71
+{
+"classname" "weapon_wall"
+"origin" "993 552 188"
+"sequence" "31"
+"angle" "90"
+"targetname" "sticky"
+"_tb_layer" "3"
+}
+// entity 72
+{
 "classname" "func_group"
 "_tb_type" "_tb_layer"
 "_tb_name" "Props"
@@ -4933,7 +5011,7 @@
 ( 1224 2128 176 ) ( 1224 2128 177 ) ( 1224 2129 176 ) clip [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 70
+// entity 73
 {
 "classname" "func_wall"
 "_tb_layer" "7"
@@ -4965,7 +5043,7 @@
 ( 1016 656 288 ) ( 1016 672 288 ) ( 1016 656 272 ) NULL [ 0 1 -0 0 ] [ 0 -0 -1 0 ] 0 1 1
 }
 }
-// entity 71
+// entity 74
 {
 "classname" "func_detail"
 "zhlt_noclip" "1"
@@ -5020,7 +5098,7 @@
 ( 1648 1060 184 ) ( 1648 1060 185 ) ( 1648 1061 184 ) wall_grey_top6 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 2 2
 }
 }
-// entity 72
+// entity 75
 {
 "classname" "func_detail"
 "_tb_layer" "7"
@@ -5078,7 +5156,7 @@
 ( 1688 1040 156 ) ( 1688 1072 156 ) ( 1688 1072 152 ) box_side_o [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 2 2
 }
 }
-// entity 73
+// entity 76
 {
 "classname" "func_wall"
 "renderamt" "255"
@@ -5095,7 +5173,7 @@
 ( 1768 1608 416 ) ( 1768 1608 384 ) ( 1768 1600 416 ) NULL [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 74
+// entity 77
 {
 "classname" "func_detail"
 "_tb_layer" "7"
@@ -5136,7 +5214,7 @@
 ( 1768 1468 228 ) ( 1768 1596 224 ) ( 1768 1468 224 ) null [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 75
+// entity 78
 {
 "classname" "teddy_spawn"
 "angles" "0 180 0"
@@ -5146,7 +5224,7 @@
 "spawnflags" "1"
 "_tb_layer" "7"
 }
-// entity 76
+// entity 79
 {
 "classname" "func_detail"
 "_tb_layer" "7"
@@ -5175,7 +5253,7 @@
 ( 1032 2144 144 ) ( 1032 2144 145 ) ( 1032 2145 144 ) 4all_crate_wood [ 0 1 0 42 ] [ 0 0 -1 -42 ] 90 0.375 0.375
 }
 }
-// entity 77
+// entity 80
 {
 "classname" "func_wall"
 "_tb_layer" "7"
@@ -5207,7 +5285,7 @@
 ( 1304 2096 208 ) ( 1304 2176 208 ) ( 1304 2096 128 ) n3b_metal_smol [ 0 -1.0000000000000002 0 24 ] [ 0 0 -1.0000000000000002 -24 ] 0 1 1
 }
 }
-// entity 78
+// entity 81
 {
 "classname" "func_detail"
 "_tb_layer" "7"
@@ -5257,7 +5335,7 @@
 ( 1715 1388 404 ) ( 1717 1391 404 ) ( 1717 1391 384 ) box_side3 [ 0.5000000000000059 0.8660254037844352 0 -43.36377 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 79
+// entity 82
 {
 "classname" "func_group"
 "_tb_type" "_tb_group"
@@ -5267,7 +5345,7 @@
 "_tb_transformation" "1 0 0 -16 0 1 0 0 0 0 1 0 0 0 0 1"
 "_tb_layer" "7"
 }
-// entity 80
+// entity 83
 {
 "classname" "func_detail"
 "_tb_group" "14"
@@ -5347,7 +5425,7 @@
 ( 1616 1320 264 ) ( 1616 1320 265 ) ( 1616 1321 264 ) 4all_crate_w2 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 0 2 2
 }
 }
-// entity 81
+// entity 84
 {
 "classname" "func_detail"
 "_tb_layer" "7"
@@ -5373,7 +5451,7 @@
 ( 1704 1824 256 ) ( 1664 1856 264 ) ( 1744 1904 256 ) 4all_floor_dbrr [ 0.9899494936611666 0 -0.14142135623730953 0 ] [ -0.009975093361076331 -0.9975093361076329 -0.06982565352753431 0 ] 0 2 2
 }
 }
-// entity 82
+// entity 85
 {
 "classname" "func_detail"
 "_tb_layer" "7"
@@ -5388,7 +5466,7 @@
 ( 1824 1984 272 ) ( 1920 2056 256 ) ( 1904 1976 256 ) 4all_floor_dbrr [ 0.9813137496771572 0 -0.19241446072101123 0 ] [ -0.007399188114982511 -0.999260354928388 -0.0377358593864108 0 ] 0 2 2
 }
 }
-// entity 83
+// entity 86
 {
 "classname" "teddy_spawn"
 "angles" "0 90 0"
@@ -5398,7 +5476,7 @@
 "spawnflags" "1"
 "_tb_layer" "7"
 }
-// entity 84
+// entity 87
 {
 "classname" "func_wall"
 "renderamt" "255"
@@ -5415,7 +5493,7 @@
 ( 1912 2096 256 ) ( 1816 2192 256 ) ( 1912 2096 248 ) null [ -0.7071067811865476 0.7071067811865476 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 85
+// entity 88
 {
 "classname" "func_wall"
 "renderamt" "255"
@@ -5432,7 +5510,7 @@
 ( 1008 2108 244 ) ( 1008 2108 224 ) ( 1008 2100 244 ) wall_grey_top6 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 2 2
 }
 }
-// entity 86
+// entity 89
 {
 "classname" "func_wall"
 "renderamt" "255"
@@ -5449,7 +5527,7 @@
 ( 520 1709.2 28 ) ( 520 1709.2 8 ) ( 520 1697.2 28 ) null [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 87
+// entity 90
 {
 "classname" "item_radio"
 "origin" "1783 1489 236"
@@ -5458,7 +5536,7 @@
 "angles" "0 270 0"
 "_tb_layer" "7"
 }
-// entity 88
+// entity 91
 {
 "classname" "func_wall"
 "_tb_layer" "7"
@@ -5472,7 +5550,7 @@
 ( 1960 1744 264 ) ( 1960 1744 265 ) ( 1960 1745 264 ) null [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 89
+// entity 92
 {
 "classname" "func_ending"
 "origin" "1736 1408 416"
@@ -5480,7 +5558,7 @@
 "model" "models/sprites/null.spr"
 "_tb_layer" "7"
 }
-// entity 90
+// entity 93
 {
 "classname" "func_detail"
 "zhlt_noclip" "1"
@@ -5495,7 +5573,7 @@
 ( 993 464 176 ) ( 993 464 177 ) ( 993 465 176 ) 4all_masjid [ 0 1 0 192 ] [ 0 0 -1 -96 ] 0 0.25 0.25
 }
 }
-// entity 91
+// entity 94
 {
 "classname" "teddy_spawn"
 "noise" "sounds/misc/buy.wav"
@@ -5504,7 +5582,7 @@
 "spawnflags" "1"
 "_tb_layer" "7"
 }
-// entity 92
+// entity 95
 {
 "classname" "func_wall"
 "_tb_layer" "7"
@@ -5530,7 +5608,7 @@
 ( 1204 2302 140 ) ( 1276 2352 128 ) ( 1258 2282 128 ) 4all_floor_dirt [ 0.9800697925016182 0.005124910499583893 -0.19858735387281415 19.398193 ] [ -0.005124910499583893 -0.9986821658715355 -0.05106531956729506 4.988037 ] 0 2 2
 }
 }
-// entity 93
+// entity 96
 {
 "classname" "place_model"
 "model" "models/props/lamp_ndu.mdl"
@@ -5539,7 +5617,7 @@
 "spawnflags" "1"
 "_tb_layer" "7"
 }
-// entity 94
+// entity 97
 {
 "classname" "place_model"
 "model" "models/props/lamp_ndu45.mdl"
@@ -5548,7 +5626,7 @@
 "spawnflags" "1"
 "_tb_layer" "7"
 }
-// entity 95
+// entity 98
 {
 "classname" "place_model"
 "model" "models/props/lamp_ndu.mdl"
@@ -5559,7 +5637,7 @@
 "spawnflags" "1"
 "_tb_layer" "7"
 }
-// entity 96
+// entity 99
 {
 "classname" "place_model"
 "model" "models/props/lamp_oil.mdl"
@@ -5568,7 +5646,7 @@
 "spawnflags" "1"
 "_tb_layer" "7"
 }
-// entity 97
+// entity 100
 {
 "classname" "place_model"
 "model" "models/props/lamp_ndu45.mdl"
@@ -5577,7 +5655,7 @@
 "spawnflags" "1"
 "_tb_layer" "7"
 }
-// entity 98
+// entity 101
 {
 "classname" "func_detail"
 "_tb_layer" "7"
@@ -5596,7 +5674,7 @@
 ( 96 1280 20 ) ( 152 1312 8 ) ( 140 1280 8 ) debris_c3 [ 0.9647638212377322 0 -0.2631174057921088 0 ] [ -0.025836078513295363 -0.9951674686602657 -0.094732287882083 0 ] 0 2 2
 }
 }
-// entity 99
+// entity 102
 {
 "classname" "place_model"
 "model" "models/props/lamp_oil.mdl"
@@ -5605,7 +5683,7 @@
 "spawnflags" "1"
 "_tb_layer" "7"
 }
-// entity 100
+// entity 103
 {
 "classname" "place_model"
 "model" "models/props/lamp_ndu45.mdl"
@@ -5614,7 +5692,7 @@
 "spawnflags" "1"
 "_tb_layer" "7"
 }
-// entity 101
+// entity 104
 {
 "classname" "func_detail"
 "_tb_layer" "7"
@@ -5679,7 +5757,7 @@
 ( 520 1444 14 ) ( 520 1526 14 ) ( 520 1526 8 ) null [ 0 1 -0 0 ] [ 0 -0 -1 0 ] 0 1 1
 }
 }
-// entity 102
+// entity 105
 {
 "classname" "place_model"
 "model" "models/props/lamp_ndu45.mdl"
@@ -5688,7 +5766,7 @@
 "spawnflags" "1"
 "_tb_layer" "7"
 }
-// entity 103
+// entity 106
 {
 "classname" "place_model"
 "model" "models/props/lamp_ndu45.mdl"
@@ -5697,7 +5775,7 @@
 "spawnflags" "1"
 "_tb_layer" "7"
 }
-// entity 104
+// entity 107
 {
 "classname" "place_model"
 "model" "models/props/lamp_oil.mdl"
@@ -5706,7 +5784,7 @@
 "spawnflags" "1"
 "_tb_layer" "7"
 }
-// entity 105
+// entity 108
 {
 "classname" "func_detail"
 "zhlt_noclip" "1"
@@ -5722,7 +5800,7 @@
 ( 528 2152 80 ) ( 528 2168 80 ) ( 528 2168 48 ) null [ 0 1 -0 0 ] [ 0 -0 -1 0 ] 0 1 1
 }
 }
-// entity 106
+// entity 109
 {
 "classname" "func_detail"
 "zhlt_noclip" "1"
@@ -5739,7 +5817,7 @@
 ( 600 2032 12 ) ( 600 2064 16 ) ( 600 2064 8 ) null [ 0 1 -0 0 ] [ 0 -0 -1 0 ] 0 1 1
 }
 }
-// entity 107
+// entity 110
 {
 "classname" "func_detail"
 "zhlt_noclip" "1"
@@ -5759,7 +5837,7 @@
 ( 600 1990 20 ) ( 600 1996 8 ) ( 600 1968 8 ) null [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 108
+// entity 111
 {
 "classname" "place_model"
 "model" "models/props/lamp_oil.mdl"
@@ -5768,7 +5846,7 @@
 "spawnflags" "1"
 "_tb_layer" "7"
 }
-// entity 109
+// entity 112
 {
 "classname" "func_detail"
 "_tb_layer" "7"
@@ -5793,7 +5871,7 @@
 ( 24 2156 72 ) ( 24 2204 8 ) ( 20 2076 60 ) b1ood_wall_rock [ 0.04489849680945926 0.9989915540104686 -0 0 ] [ -0.03362085788136383 0.0015110497924208464 -0.9994335168703549 0 ] 0 2 2
 }
 }
-// entity 110
+// entity 113
 {
 "classname" "misc_model"
 "origin" "1744 1408 408"
@@ -5802,14 +5880,14 @@
 "spawnflags" "66"
 "_tb_layer" "7"
 }
-// entity 111
+// entity 114
 {
 "classname" "place_model"
 "model" "models/props/lamp_wall.mdl"
 "origin" "1352 1704 216"
 "_tb_layer" "7"
 }
-// entity 112
+// entity 115
 {
 "classname" "func_detail"
 "_tb_layer" "7"
@@ -5832,7 +5910,7 @@
 ( 1376 1648 134 ) ( 1376 1760 134 ) ( 1376 1760 128 ) null [ 0 1 -0 0 ] [ 0 -0 -1 0 ] 0 1 1
 }
 }
-// entity 113
+// entity 116
 {
 "classname" "func_detail"
 "_tb_layer" "7"
@@ -5848,7 +5926,7 @@
 ( 1192 1568 136 ) ( 1216 1568 128 ) ( 1216 1504 128 ) 4all_floor_rff2 [ 0.9486832980505139 0 -0.316227766016838 0 ] [ 0 -1 0 0 ] 0 2 2
 }
 }
-// entity 114
+// entity 117
 {
 "classname" "func_detail"
 "_tb_layer" "7"
@@ -5862,7 +5940,7 @@
 ( 1733 1375 432 ) ( 1739 1384 432 ) ( 1739 1384 408 ) null [ 0.5547001962252293 0.8320502943378437 -0 0 ] [ 0 -0 -1 0 ] 0 1 1
 }
 }
-// entity 115
+// entity 118
 {
 "classname" "func_detail"
 "_tb_layer" "7"
@@ -6002,7 +6080,7 @@
 ( 1806 1452 189 ) ( 1806 1452 192 ) ( 1791 1508 192 ) null [ -0.25873608522408353 0.9659480515032451 0 0 ] [ -0 0 -1 0 ] 0 1 1
 }
 }
-// entity 116
+// entity 119
 {
 "classname" "place_model"
 "model" "models/props/lamp_ndu45.mdl"
@@ -6011,7 +6089,7 @@
 "spawnflags" "1"
 "_tb_layer" "7"
 }
-// entity 117
+// entity 120
 {
 "classname" "place_model"
 "model" "models/props/lamp_ndu.mdl"
@@ -6020,7 +6098,7 @@
 "spawnflags" "1"
 "_tb_layer" "7"
 }
-// entity 118
+// entity 121
 {
 "classname" "func_detail"
 "zhlt_noclip" "1"
@@ -6091,7 +6169,7 @@
 ( 1968 2064 352 ) ( 1984 2064 368 ) ( 1984 2192 368 ) 4all_wall_red [ -0.7071067811865476 0 -0.7071067811865476 0 ] [ 0 -1 -0 0 ] 0 2 2
 }
 }
-// entity 119
+// entity 122
 {
 "classname" "place_model"
 "model" "models/props/lamp_ndu45.mdl"
@@ -6100,7 +6178,7 @@
 "spawnflags" "1"
 "_tb_layer" "7"
 }
-// entity 120
+// entity 123
 {
 "classname" "place_model"
 "model" "models/props/lamp_oil.mdl"
@@ -6109,7 +6187,7 @@
 "spawnflags" "1"
 "_tb_layer" "7"
 }
-// entity 121
+// entity 124
 {
 "classname" "place_model"
 "model" "models/props/lamp_oil.mdl"
@@ -6118,7 +6196,7 @@
 "spawnflags" "1"
 "_tb_layer" "7"
 }
-// entity 122
+// entity 125
 {
 "classname" "func_group"
 "_tb_type" "_tb_layer"
@@ -6126,7 +6204,7 @@
 "_tb_id" "8"
 "_tb_layer_sort_index" "4"
 }
-// entity 123
+// entity 126
 {
 "classname" "spawn_zombie"
 "origin" "1168 80 40"
@@ -6135,7 +6213,7 @@
 "angles" "0 0 0"
 "_tb_layer" "8"
 }
-// entity 124
+// entity 127
 {
 "classname" "spawn_zombie"
 "origin" "1912 608 160"
@@ -6144,7 +6222,7 @@
 "targetname" "spawn"
 "_tb_layer" "8"
 }
-// entity 125
+// entity 128
 {
 "classname" "spawn_zombie"
 "origin" "1920 528 160"
@@ -6153,7 +6231,7 @@
 "targetname" "spawn"
 "_tb_layer" "8"
 }
-// entity 126
+// entity 129
 {
 "classname" "spawn_zombie"
 "origin" "1056 1384 152"
@@ -6162,7 +6240,7 @@
 "angles" "0 0 0"
 "_tb_layer" "8"
 }
-// entity 127
+// entity 130
 {
 "classname" "spawn_zombie"
 "origin" "1152 1336 152"
@@ -6171,7 +6249,7 @@
 "angles" "0 0 0"
 "_tb_layer" "8"
 }
-// entity 128
+// entity 131
 {
 "classname" "spawn_zombie"
 "origin" "1072 1272 152"
@@ -6180,7 +6258,7 @@
 "angles" "0 0 0"
 "_tb_layer" "8"
 }
-// entity 129
+// entity 132
 {
 "classname" "spawn_zombie"
 "origin" "680 1752 40"
@@ -6190,7 +6268,7 @@
 "target" "p8"
 "_tb_layer" "8"
 }
-// entity 130
+// entity 133
 {
 "classname" "spawn_zombie"
 "origin" "1864 1032 416"
@@ -6200,7 +6278,7 @@
 "target" "p9"
 "_tb_layer" "8"
 }
-// entity 131
+// entity 134
 {
 "classname" "spawn_zombie"
 "origin" "1864 1296 416"
@@ -6210,7 +6288,7 @@
 "target" "p9"
 "_tb_layer" "8"
 }
-// entity 132
+// entity 135
 {
 "classname" "spawn_zombie"
 "origin" "1720 1824 416"
@@ -6220,7 +6298,7 @@
 "target" "p10"
 "_tb_layer" "8"
 }
-// entity 133
+// entity 136
 {
 "classname" "spawn_zombie"
 "origin" "552 2016 40"
@@ -6230,7 +6308,7 @@
 "target" "b11"
 "_tb_layer" "8"
 }
-// entity 134
+// entity 137
 {
 "classname" "spawn_zombie"
 "origin" "416 2200 40"
@@ -6240,7 +6318,7 @@
 "target" "b12"
 "_tb_layer" "8"
 }
-// entity 135
+// entity 138
 {
 "classname" "spawn_zombie"
 "origin" "464 2280 40"
@@ -6250,7 +6328,7 @@
 "target" "b13"
 "_tb_layer" "8"
 }
-// entity 136
+// entity 139
 {
 "classname" "spawn_zombie"
 "origin" "1744 2616 288"
@@ -6260,7 +6338,7 @@
 "target" "back-b2"
 "_tb_layer" "8"
 }
-// entity 137
+// entity 140
 {
 "classname" "spawn_zombie"
 "origin" "1744 2416 288"
@@ -6270,7 +6348,7 @@
 "target" "back-b1"
 "_tb_layer" "8"
 }
-// entity 138
+// entity 141
 {
 "classname" "spawn_zombie"
 "origin" "2024 1528 160"
@@ -6280,7 +6358,7 @@
 "targetname" "kitchen"
 "_tb_layer" "8"
 }
-// entity 139
+// entity 142
 {
 "classname" "spawn_zombie"
 "origin" "1976 1200 168"
@@ -6290,7 +6368,7 @@
 "targetname" "kitchen"
 "_tb_layer" "8"
 }
-// entity 140
+// entity 143
 {
 "classname" "spawn_zombie"
 "origin" "1912 736 160"
@@ -6299,7 +6377,7 @@
 "targetname" "spawn"
 "_tb_layer" "8"
 }
-// entity 141
+// entity 144
 {
 "classname" "spawn_zombie"
 "origin" "592 96 40"
@@ -6309,7 +6387,7 @@
 "target" "p5a"
 "_tb_layer" "8"
 }
-// entity 142
+// entity 145
 {
 "classname" "spawn_zombie"
 "origin" "656 72 40"
@@ -6319,7 +6397,7 @@
 "target" "p6a"
 "_tb_layer" "8"
 }
-// entity 143
+// entity 146
 {
 "classname" "spawn_zombie"
 "origin" "720 48 40"
@@ -6329,7 +6407,7 @@
 "target" "p7a"
 "_tb_layer" "8"
 }
-// entity 144
+// entity 147
 {
 "classname" "spawn_zombie"
 "origin" "2080 1864 288"
@@ -6339,7 +6417,7 @@
 "target" "p11"
 "_tb_layer" "8"
 }
-// entity 145
+// entity 148
 {
 "classname" "spawn_zombie"
 "origin" "64 1328 56"
@@ -6348,7 +6426,7 @@
 "spawnflags" "7"
 "_tb_layer" "8"
 }
-// entity 146
+// entity 149
 {
 "classname" "func_group"
 "_tb_type" "_tb_layer"
@@ -6356,7 +6434,7 @@
 "_tb_id" "10"
 "_tb_layer_sort_index" "6"
 }
-// entity 147
+// entity 150
 {
 "classname" "func_door_nzp"
 "cost" "750"
@@ -6375,7 +6453,7 @@
 ( 1248 1056 136 ) ( 1248 1056 137 ) ( 1248 1057 136 ) null [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 148
+// entity 151
 {
 "classname" "func_door_nzp"
 "cost" "500"
@@ -6394,7 +6472,7 @@
 ( 1440 864 136 ) ( 1440 864 137 ) ( 1440 865 136 ) mechanical_door [ 0 1 0 16 ] [ 0 0 -1 16 ] 270 2 2
 }
 }
-// entity 149
+// entity 152
 {
 "classname" "func_door_nzp"
 "cost" "500"
@@ -6413,7 +6491,7 @@
 ( 1576 832 128 ) ( 1576 832 129 ) ( 1576 833 128 ) NULL [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 150
+// entity 153
 {
 "classname" "func_door_nzp"
 "cost" "750"
@@ -6432,7 +6510,7 @@
 ( 1440 1376 136 ) ( 1440 1376 137 ) ( 1440 1377 136 ) mechanical_door [ 0 1 0 16 ] [ 0 0 -1 0 ] 270 2 2
 }
 }
-// entity 151
+// entity 154
 {
 "classname" "func_door_nzp"
 "angles" "-90 0 0"
@@ -6450,7 +6528,7 @@
 ( 856 1408 136 ) ( 856 1408 137 ) ( 856 1409 136 ) n3b_metal_door [ 0 1 0 32 ] [ 0 0 -1 -10 ] 270 2 2
 }
 }
-// entity 152
+// entity 155
 {
 "classname" "func_door_nzp"
 "cost" "1000"
@@ -6469,7 +6547,7 @@
 ( 264 2040 16 ) ( 264 2040 17 ) ( 264 2041 16 ) NULL [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 153
+// entity 156
 {
 "classname" "func_door_nzp"
 "spawnflags" "64"
@@ -6486,7 +6564,7 @@
 ( 888 2608 128 ) ( 888 2608 129 ) ( 888 2609 128 ) n3b_metal_door [ 0 1 0 -40 ] [ 0 0 -1 -10 ] 270 2 2
 }
 }
-// entity 154
+// entity 157
 {
 "classname" "func_door_nzp"
 "cost" "1000"
@@ -6505,7 +6583,7 @@
 ( 1576 1364 392 ) ( 1576 1364 393 ) ( 1576 1365 392 ) NULL [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 155
+// entity 158
 {
 "classname" "func_door_nzp"
 "cost" "1000"
@@ -6525,7 +6603,7 @@
 ( 1864 1752 264 ) ( 1864 1752 265 ) ( 1864 1753 264 ) mechanical_door [ 2.220446049250313e-16 -1 0 12 ] [ 0 0 -1 -11 ] 90 1.5 1.5
 }
 }
-// entity 156
+// entity 159
 {
 "classname" "func_door_nzp"
 "angles" "-90 0 0"
@@ -6545,7 +6623,7 @@
 ( 1608 2112 264 ) ( 1608 2112 265 ) ( 1608 2113 264 ) NULL [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 157
+// entity 160
 {
 "classname" "func_door_nzp"
 "angles" "-90 0 0"
@@ -6562,7 +6640,7 @@
 ( 1336 1584 136 ) ( 1336 1584 137 ) ( 1336 1585 136 ) NULL [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 158
+// entity 161
 {
 "classname" "func_door_nzp"
 "cost" "1000"
@@ -6581,7 +6659,7 @@
 ( 1704 1032 424 ) ( 1704 1032 425 ) ( 1704 1033 424 ) null [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 159
+// entity 162
 {
 "classname" "func_group"
 "_tb_type" "_tb_layer"
@@ -6607,7 +6685,7 @@
 ( 1376 1752 160 ) ( 1376 1752 161 ) ( 1376 1753 160 ) clip [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 160
+// entity 163
 {
 "classname" "func_detail"
 "_tb_layer" "15"
@@ -6693,42 +6771,42 @@
 ( 1384 412 138 ) ( 1384 411 138 ) ( 1384 412 139 ) null [ -0 1 0 0 ] [ -0 0 -1 0 ] 0 1 1
 }
 }
-// entity 161
+// entity 164
 {
 "classname" "mystery_box_tp_spot"
 "angles" "0 270 0"
 "origin" "1368 348 162"
 "_tb_layer" "15"
 }
-// entity 162
+// entity 165
 {
 "classname" "mystery_box"
 "origin" "116 2500 40"
 "angles" "0 45 0"
 "_tb_layer" "15"
 }
-// entity 163
+// entity 166
 {
 "classname" "mystery_box_tp_spot"
 "origin" "1520 2512 152"
 "angles" "0 270 0"
 "_tb_layer" "15"
 }
-// entity 164
+// entity 167
 {
 "classname" "mystery_box_tp_spot"
 "origin" "1496 1920 280"
 "angles" "0 90 0"
 "_tb_layer" "15"
 }
-// entity 165
+// entity 168
 {
 "classname" "mystery_box_tp_spot"
 "origin" "1360 1704 160"
 "angles" "0 270 0"
 "_tb_layer" "15"
 }
-// entity 166
+// entity 169
 {
 "classname" "func_detail"
 "_tb_layer" "15"
@@ -6769,7 +6847,7 @@
 ( 1376 1768 136 ) ( 1376 1767 136 ) ( 1376 1768 137 ) null [ -0 1 0 0 ] [ -0 0 -1 0 ] 0 1 1
 }
 }
-// entity 167
+// entity 170
 {
 "classname" "func_detail"
 "_tb_layer" "15"
@@ -6810,7 +6888,7 @@
 ( 1512 1976 266 ) ( 1512 1976 267 ) ( 1512 1977 266 ) 4all_crate_w2 [ 2.6469779601696886e-23 -0.9999999999999865 -1.6292067959099056e-07 -64 ] [ -1.6653345369377348e-16 -1.6292067959099056e-07 0.9999999999999865 -82 ] 0 1 1
 }
 }
-// entity 168
+// entity 171
 {
 "classname" "func_detail"
 "_tb_layer" "15"
@@ -6851,7 +6929,7 @@
 ( 1536 2576 130 ) ( 1536 2575 130 ) ( 1536 2576 131 ) null [ -0 1 0 0 ] [ -0 0 -1 0 ] 0 1 1
 }
 }
-// entity 169
+// entity 172
 {
 "classname" "func_detail"
 "_tb_layer" "15"
@@ -6901,7 +6979,7 @@
 ( 92 2464 32 ) ( 92 2478 32 ) ( 92 2478 8 ) 4all_cement [ 0 1 -0 0 ] [ 0 -0 -1 0 ] 0 2 2
 }
 }
-// entity 170
+// entity 173
 {
 "classname" "func_group"
 "_tb_type" "_tb_layer"
@@ -6960,40 +7038,44 @@
 ( 1808 1024 128 ) ( 1808 1024 129 ) ( 1808 1025 128 ) clip [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 171
+// entity 174
 {
 "classname" "perk_double"
 "origin" "1792 1060 160"
 "angles" "0 180 0"
 "model" "models/machines/hl_scale/double_tap.mdl"
 "spawnflags" "1536"
+"aistatus" "sounds/music/perksacola/doubletap.wav"
 "_tb_layer" "16"
 }
-// entity 172
+// entity 175
 {
 "classname" "perk_deadshot"
 "origin" "888 1080 160"
 "angles" "0 45 0"
 "model" "models/machines/hl_scale/deadshot.mdl"
+"aistatus" "sounds/music/perksacola/deadshot.wav"
 "_tb_layer" "16"
 }
-// entity 173
+// entity 176
 {
 "classname" "perk_speed"
 "angles" "0 225 0"
 "origin" "1360 624 160"
 "model" "models/machines/hl_scale/speed_cola.mdl"
+"aistatus" "sounds/music/perksacola/speedcola.wav"
 "_tb_layer" "16"
 }
-// entity 174
+// entity 177
 {
 "classname" "perk_staminup"
 "origin" "1676 1324 416"
 "angles" "0 225 0"
 "model" "models/machines/hl_scale/staminup.mdl"
+"aistatus" "sounds/music/perksacola/staminup.wav"
 "_tb_layer" "16"
 }
-// entity 175
+// entity 178
 {
 "classname" "perk_pap"
 "angles" "0 270 0"
@@ -7012,25 +7094,27 @@
 "spawnflags" "3"
 "_tb_layer" "16"
 }
-// entity 176
+// entity 179
 {
 "classname" "perk_revive"
 "angles" "0 90 0"
 "origin" "936 2112 160"
 "model" "models/machines/hl_scale/quick_revive.mdl"
 "killtarget" "cliprev"
+"aistatus" "sounds/music/perksacola/quickrevive.wav"
 "_tb_layer" "16"
 }
-// entity 177
+// entity 180
 {
 "classname" "perk_juggernog"
 "angles" "0 180 0"
 "origin" "504 1744 40"
 "model" "models/machines/hl_scale/juggernog.mdl"
 "spawnflags" "2"
+"aistatus" "sounds/music/perksacola/juggernog.wav"
 "_tb_layer" "16"
 }
-// entity 178
+// entity 181
 {
 "classname" "trigger_awardpoints"
 "points" "25"
@@ -7047,7 +7131,7 @@
 ( 1808 1024 128 ) ( 1808 1024 129 ) ( 1808 1025 128 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 179
+// entity 182
 {
 "classname" "trigger_awardpoints"
 "points" "25"
@@ -7063,7 +7147,7 @@
 ( 1392 656 128 ) ( 1392 576 128 ) ( 1392 656 216 ) trigger [ -0 1 0 0 ] [ -0 0 -1 0 ] 0 1 1
 }
 }
-// entity 180
+// entity 183
 {
 "classname" "trigger_awardpoints"
 "points" "25"
@@ -7079,7 +7163,7 @@
 ( 884 1092 168 ) ( 892 1084 168 ) ( 892 1084 296 ) trigger [ -0.7071067811865476 0.7071067811865476 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 181
+// entity 184
 {
 "classname" "trigger_awardpoints"
 "points" "25"
@@ -7096,7 +7180,7 @@
 ( 520 1792 120 ) ( 520 1792 8 ) ( 520 1696 120 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 182
+// entity 185
 {
 "classname" "trigger_awardpoints"
 "points" "25"
@@ -7114,7 +7198,7 @@
 ( 984 2128 192 ) ( 984 2128 128 ) ( 984 2096 192 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 183
+// entity 186
 {
 "classname" "trigger_awardpoints"
 "points" "25"
@@ -7130,7 +7214,7 @@
 ( 1704 1352 392 ) ( 1704 1352 393 ) ( 1704 1353 392 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 184
+// entity 187
 {
 "classname" "func_wall"
 "rendermode" "4"
@@ -7147,7 +7231,7 @@
 ( 984 2128 192 ) ( 984 2128 128 ) ( 984 2096 192 ) CLIP [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 185
+// entity 188
 {
 "classname" "func_group"
 "_tb_type" "_tb_layer"
@@ -7342,7 +7426,7 @@
 ( 896 2416 248 ) ( 1376 2224 248 ) ( 1376 2224 376 ) hint [ -0.9284766908852594 0.3713906763541038 0 0 ] [ 0 0 -1 0 ] 0 4 4
 }
 }
-// entity 186
+// entity 189
 {
 "classname" "func_group"
 "_tb_type" "_tb_layer"
@@ -7458,7 +7542,7 @@
 ( 1968 2064 296 ) ( 1968 2064 297 ) ( 1968 2065 296 ) clip [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 187
+// entity 190
 {
 "classname" "item_barricade"
 "origin" "1636 156 192"
@@ -7467,7 +7551,7 @@
 "model" "models/misc/window.mdl"
 "_tb_layer" "18"
 }
-// entity 188
+// entity 191
 {
 "classname" "item_barricade"
 "origin" "1708 364 192"
@@ -7476,7 +7560,7 @@
 "model" "models/misc/window.mdl"
 "_tb_layer" "18"
 }
-// entity 189
+// entity 192
 {
 "classname" "item_barricade"
 "origin" "1580 908 192"
@@ -7485,7 +7569,7 @@
 "angles" "0 180 0"
 "_tb_layer" "18"
 }
-// entity 190
+// entity 193
 {
 "classname" "item_barricade"
 "origin" "1708 300 192"
@@ -7494,7 +7578,7 @@
 "model" "models/misc/window.mdl"
 "_tb_layer" "18"
 }
-// entity 191
+// entity 194
 {
 "classname" "item_barricade"
 "origin" "1812 1204 192"
@@ -7503,7 +7587,7 @@
 "angles" "0 180 0"
 "_tb_layer" "18"
 }
-// entity 192
+// entity 195
 {
 "classname" "item_barricade"
 "origin" "1060 284 192"
@@ -7512,7 +7596,7 @@
 "model" "models/misc/window.mdl"
 "_tb_layer" "18"
 }
-// entity 193
+// entity 196
 {
 "classname" "item_barricade"
 "origin" "1212 284 192"
@@ -7521,7 +7605,7 @@
 "model" "models/misc/window.mdl"
 "_tb_layer" "18"
 }
-// entity 194
+// entity 197
 {
 "classname" "item_barricade"
 "origin" "1140 284 192"
@@ -7530,7 +7614,7 @@
 "model" "models/misc/window.mdl"
 "_tb_layer" "18"
 }
-// entity 195
+// entity 198
 {
 "classname" "item_barricade"
 "origin" "524 1508 72"
@@ -7539,7 +7623,7 @@
 "model" "models/misc/window.mdl"
 "_tb_layer" "18"
 }
-// entity 196
+// entity 199
 {
 "classname" "item_barricade"
 "origin" "268 2012 72"
@@ -7548,7 +7632,7 @@
 "model" "models/misc/window.mdl"
 "_tb_layer" "18"
 }
-// entity 197
+// entity 200
 {
 "classname" "item_barricade"
 "origin" "332 2284 72"
@@ -7557,7 +7641,7 @@
 "model" "models/misc/window.mdl"
 "_tb_layer" "18"
 }
-// entity 198
+// entity 201
 {
 "classname" "item_barricade"
 "origin" "1708 1156 448"
@@ -7566,7 +7650,7 @@
 "model" "models/misc/window.mdl"
 "_tb_layer" "18"
 }
-// entity 199
+// entity 202
 {
 "classname" "item_barricade"
 "origin" "1524 1740 448"
@@ -7575,7 +7659,7 @@
 "model" "models/misc/window.mdl"
 "_tb_layer" "18"
 }
-// entity 200
+// entity 203
 {
 "classname" "item_barricade"
 "origin" "1540 2612 320"
@@ -7585,7 +7669,7 @@
 "model" "models/misc/window.mdl"
 "_tb_layer" "18"
 }
-// entity 201
+// entity 204
 {
 "classname" "item_barricade"
 "origin" "1540 2412 320"
@@ -7595,7 +7679,7 @@
 "model" "models/misc/window.mdl"
 "_tb_layer" "18"
 }
-// entity 202
+// entity 205
 {
 "classname" "item_barricade"
 "origin" "396 2348 72"
@@ -7604,7 +7688,7 @@
 "model" "models/misc/window.mdl"
 "_tb_layer" "18"
 }
-// entity 203
+// entity 206
 {
 "classname" "item_barricade"
 "origin" "1812 1364 192"
@@ -7613,7 +7697,7 @@
 "angles" "0 180 0"
 "_tb_layer" "18"
 }
-// entity 204
+// entity 207
 {
 "classname" "item_barricade"
 "model" "models/misc/window.mdl"
@@ -7622,7 +7706,7 @@
 "targetname" "bPAP"
 "_tb_layer" "18"
 }
-// entity 205
+// entity 208
 {
 "classname" "func_group"
 "_tb_type" "_tb_layer"
@@ -7630,7 +7714,7 @@
 "_tb_id" "19"
 "_tb_layer_sort_index" "11"
 }
-// entity 206
+// entity 209
 {
 "classname" "light"
 "_light" "255 255 127 144"
@@ -7638,7 +7722,7 @@
 "origin" "1184 472 200"
 "_tb_layer" "19"
 }
-// entity 207
+// entity 210
 {
 "classname" "light"
 "_light" "255 255 127 144"
@@ -7646,7 +7730,7 @@
 "origin" "984 1440 240"
 "_tb_layer" "19"
 }
-// entity 208
+// entity 211
 {
 "classname" "light_spot"
 "_light" "255 255 127 160"
@@ -7657,7 +7741,7 @@
 "pitch" "-90"
 "_tb_layer" "19"
 }
-// entity 209
+// entity 212
 {
 "classname" "light"
 "_light" "255 255 127 144"
@@ -7665,7 +7749,7 @@
 "origin" "1496 800 240"
 "_tb_layer" "19"
 }
-// entity 210
+// entity 213
 {
 "classname" "light_spot"
 "_light" "255 255 127 128"
@@ -7678,7 +7762,7 @@
 "pitch" "-90"
 "_tb_layer" "19"
 }
-// entity 211
+// entity 214
 {
 "classname" "light"
 "_light" "255 255 127 144"
@@ -7686,7 +7770,7 @@
 "origin" "1240 1184 240"
 "_tb_layer" "19"
 }
-// entity 212
+// entity 215
 {
 "classname" "light"
 "_light" "255 255 127 144"
@@ -7694,7 +7778,7 @@
 "origin" "1640 904 408"
 "_tb_layer" "19"
 }
-// entity 213
+// entity 216
 {
 "classname" "light_spot"
 "_light" "255 255 127 144"
@@ -7705,7 +7789,7 @@
 "target" "stamdir"
 "_tb_layer" "19"
 }
-// entity 214
+// entity 217
 {
 "classname" "light_spot"
 "_light" "255 255 127 128"
@@ -7716,7 +7800,7 @@
 "_cone2" "40"
 "_tb_layer" "19"
 }
-// entity 215
+// entity 218
 {
 "classname" "light"
 "_light" "255 255 127 96"
@@ -7724,7 +7808,7 @@
 "origin" "1544 2280 280"
 "_tb_layer" "19"
 }
-// entity 216
+// entity 219
 {
 "classname" "light"
 "_light" "255 255 127 64"
@@ -7732,7 +7816,7 @@
 "origin" "1608 1928 328"
 "_tb_layer" "19"
 }
-// entity 217
+// entity 220
 {
 "classname" "light"
 "_light" "255 255 127 144"
@@ -7740,7 +7824,7 @@
 "origin" "1400 2512 280"
 "_tb_layer" "19"
 }
-// entity 218
+// entity 221
 {
 "classname" "light"
 "_light" "255 255 127 144"
@@ -7748,7 +7832,7 @@
 "origin" "1072 2296 256"
 "_tb_layer" "19"
 }
-// entity 219
+// entity 222
 {
 "classname" "light"
 "_light" "255 255 127 64"
@@ -7756,7 +7840,7 @@
 "origin" "88 2272 72"
 "_tb_layer" "19"
 }
-// entity 220
+// entity 223
 {
 "classname" "light"
 "_light" "255 255 127 96"
@@ -7764,7 +7848,7 @@
 "origin" "488 2528 72"
 "_tb_layer" "19"
 }
-// entity 221
+// entity 224
 {
 "classname" "light"
 "_light" "255 255 127 64"
@@ -7772,7 +7856,7 @@
 "origin" "80 1944 72"
 "_tb_layer" "19"
 }
-// entity 222
+// entity 225
 {
 "classname" "light"
 "_light" "255 255 127 128"
@@ -7780,7 +7864,7 @@
 "origin" "400 1456 80"
 "_tb_layer" "19"
 }
-// entity 223
+// entity 226
 {
 "classname" "light"
 "delay" "2"
@@ -7789,7 +7873,7 @@
 "_light" "200 200 100 200"
 "_tb_layer" "19"
 }
-// entity 224
+// entity 227
 {
 "classname" "light"
 "_light" "255 255 127 64"
@@ -7797,35 +7881,11 @@
 "origin" "1824 1984 328"
 "_tb_layer" "19"
 }
-// entity 225
+// entity 228
 {
 "classname" "info_null"
 "origin" "1488 1496 416"
 "targetname" "screendir"
-"_tb_layer" "19"
-}
-// entity 226
-{
-"classname" "light"
-"_light" "255 160 127 48"
-"delay" "2"
-"origin" "408 1784 16"
-"_tb_layer" "19"
-}
-// entity 227
-{
-"classname" "light"
-"_light" "255 160 127 48"
-"delay" "2"
-"origin" "40 1296 32"
-"_tb_layer" "19"
-}
-// entity 228
-{
-"classname" "light"
-"_light" "255 160 127 48"
-"delay" "2"
-"origin" "504 2176 88"
 "_tb_layer" "19"
 }
 // entity 229
@@ -7833,17 +7893,41 @@
 "classname" "light"
 "_light" "255 160 127 48"
 "delay" "2"
-"origin" "592 1976 32"
+"origin" "408 1784 16"
 "_tb_layer" "19"
 }
 // entity 230
+{
+"classname" "light"
+"_light" "255 160 127 48"
+"delay" "2"
+"origin" "40 1296 32"
+"_tb_layer" "19"
+}
+// entity 231
+{
+"classname" "light"
+"_light" "255 160 127 48"
+"delay" "2"
+"origin" "504 2176 88"
+"_tb_layer" "19"
+}
+// entity 232
+{
+"classname" "light"
+"_light" "255 160 127 48"
+"delay" "2"
+"origin" "592 1976 32"
+"_tb_layer" "19"
+}
+// entity 233
 {
 "classname" "info_null"
 "origin" "1624 1192 392"
 "targetname" "stamdir"
 "_tb_layer" "19"
 }
-// entity 231
+// entity 234
 {
 "classname" "light"
 "_light" "255 255 127 64"
@@ -7852,7 +7936,7 @@
 "style" "11"
 "_tb_layer" "19"
 }
-// entity 232
+// entity 235
 {
 "classname" "light"
 "_light" "255 255 127 48"
@@ -7860,7 +7944,7 @@
 "origin" "1704 1672 472"
 "_tb_layer" "19"
 }
-// entity 233
+// entity 236
 {
 "classname" "light_spot"
 "_light" "255 255 127 64"
@@ -7871,7 +7955,7 @@
 "pitch" "90"
 "_tb_layer" "19"
 }
-// entity 234
+// entity 237
 {
 "classname" "light"
 "_light" "255 160 127 48"
@@ -7879,7 +7963,7 @@
 "origin" "2060 1260 160"
 "_tb_layer" "19"
 }
-// entity 235
+// entity 238
 {
 "classname" "func_group"
 "_tb_type" "_tb_layer"
@@ -7888,55 +7972,55 @@
 "_tb_layer_sort_index" "12"
 "_tb_layer_hidden" "1"
 }
-// entity 236
+// entity 239
 {
 "classname" "zombie_horde_point"
 "origin" "1200 2496 152"
 "_tb_layer" "20"
 }
-// entity 237
+// entity 240
 {
 "classname" "zombie_horde_point"
 "origin" "208 2232 40"
 "_tb_layer" "20"
 }
-// entity 238
+// entity 241
 {
 "classname" "zombie_horde_point"
 "origin" "1312 1112 160"
 "_tb_layer" "20"
 }
-// entity 239
+// entity 242
 {
 "classname" "zombie_horde_point"
 "origin" "1528 1432 160"
 "_tb_layer" "20"
 }
-// entity 240
+// entity 243
 {
 "classname" "zombie_horde_point"
 "origin" "1584 272 160"
 "_tb_layer" "20"
 }
-// entity 241
+// entity 244
 {
 "classname" "zombie_horde_point"
 "origin" "1520 1120 416"
 "_tb_layer" "20"
 }
-// entity 242
+// entity 245
 {
 "classname" "zombie_horde_point"
 "origin" "1696 1544 416"
 "_tb_layer" "20"
 }
-// entity 243
+// entity 246
 {
 "classname" "zombie_horde_point"
 "origin" "1296 512 160"
 "_tb_layer" "20"
 }
-// entity 244
+// entity 247
 {
 "classname" "func_group"
 "_tb_type" "_tb_layer"
@@ -7944,7 +8028,7 @@
 "_tb_id" "21"
 "_tb_layer_sort_index" "13"
 }
-// entity 245
+// entity 248
 {
 "classname" "spawn_zone"
 "zone_name" "spawn"
@@ -7962,7 +8046,7 @@
 ( 1712 224 144 ) ( 1712 224 145 ) ( 1712 225 144 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 246
+// entity 249
 {
 "classname" "spawn_zone"
 "adjacent_zones" "end, spawn, bump"
@@ -7980,7 +8064,7 @@
 ( 1712 224 144 ) ( 1712 224 145 ) ( 1712 225 144 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 247
+// entity 250
 {
 "classname" "spawn_zone"
 "zone_name" "end"
@@ -8007,7 +8091,7 @@
 ( 1760 224 144 ) ( 1760 224 145 ) ( 1760 225 144 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 248
+// entity 251
 {
 "classname" "spawn_zone"
 "zone_name" "bump"
@@ -8025,7 +8109,7 @@
 ( 1968 224 144 ) ( 1968 224 145 ) ( 1968 225 144 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 249
+// entity 252
 {
 "classname" "spawn_zone"
 "adjacent_zones" "bunker, bump"
@@ -8043,7 +8127,7 @@
 ( 1808 224 144 ) ( 1808 224 145 ) ( 1808 225 144 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 250
+// entity 253
 {
 "classname" "spawn_zone"
 "zone_name" "bunker"
@@ -8061,7 +8145,7 @@
 ( 880 160 128 ) ( 880 160 129 ) ( 880 161 128 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 251
+// entity 254
 {
 "classname" "spawn_zone"
 "adjacent_zones" "bunker, courtyard"
@@ -8079,7 +8163,7 @@
 ( 864 160 128 ) ( 864 160 129 ) ( 864 161 128 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 252
+// entity 255
 {
 "classname" "spawn_zone"
 "adjacent_zones" "speed, jugg, double"
@@ -8097,7 +8181,7 @@
 ( 1392 160 128 ) ( 1392 160 129 ) ( 1392 161 128 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 253
+// entity 256
 {
 "classname" "spawn_zone"
 "adjacent_zones" "spawn, courtyard"
@@ -8115,7 +8199,7 @@
 ( 1440 160 128 ) ( 1440 160 129 ) ( 1440 161 128 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 254
+// entity 257
 {
 "classname" "spawn_zone"
 "adjacent_zones" "spawn, courtyard"
@@ -8133,15 +8217,16 @@
 ( 1808 160 128 ) ( 1808 160 129 ) ( 1808 161 128 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 255
+// entity 258
 {
 "classname" "func_group"
 "_tb_type" "_tb_layer"
 "_tb_name" "WepLights"
 "_tb_id" "22"
 "_tb_layer_sort_index" "14"
+"_tb_layer_hidden" "1"
 }
-// entity 256
+// entity 259
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8150,7 +8235,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 257
+// entity 260
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8159,7 +8244,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 258
+// entity 261
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8168,7 +8253,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 259
+// entity 262
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8177,7 +8262,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 260
+// entity 263
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8186,7 +8271,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 261
+// entity 264
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8195,7 +8280,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 262
+// entity 265
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8204,7 +8289,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 263
+// entity 266
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8213,7 +8298,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 264
+// entity 267
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8222,7 +8307,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 265
+// entity 268
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8231,7 +8316,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 266
+// entity 269
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8240,7 +8325,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 267
+// entity 270
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8249,7 +8334,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 268
+// entity 271
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8258,7 +8343,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 269
+// entity 272
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8267,7 +8352,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 270
+// entity 273
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8276,7 +8361,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 271
+// entity 274
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8285,7 +8370,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 272
+// entity 275
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8294,7 +8379,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 273
+// entity 276
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8303,7 +8388,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 274
+// entity 277
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8312,7 +8397,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 275
+// entity 278
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8321,7 +8406,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 276
+// entity 279
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8330,7 +8415,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 277
+// entity 280
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8339,7 +8424,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 278
+// entity 281
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8348,7 +8433,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 279
+// entity 282
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8357,7 +8442,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 280
+// entity 283
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8366,7 +8451,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 281
+// entity 284
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8375,7 +8460,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 282
+// entity 285
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8384,7 +8469,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 283
+// entity 286
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8393,7 +8478,7 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 284
+// entity 287
 {
 "classname" "light"
 "_light" "240 48 40 16"
@@ -8402,11 +8487,20 @@
 "delay" "2"
 "_tb_layer" "22"
 }
-// entity 285
+// entity 288
 {
 "classname" "light"
 "_light" "240 48 40 16"
 "origin" "1358 2662 188"
+"style" "11"
+"delay" "2"
+"_tb_layer" "22"
+}
+// entity 289
+{
+"classname" "light"
+"_light" "240 48 40 16"
+"origin" "1006 520 188"
 "style" "11"
 "delay" "2"
 "_tb_layer" "22"

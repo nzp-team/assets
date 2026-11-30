@@ -394,6 +394,13 @@
 	mangle(string) : "Mangle (Pitch Yaw Roll)"
 ]
 
+@PointClass size(-8 -8 -8, 8 8 8) base(SpawnLimits, Angles) = info_gameover_camera : "Game Over Camera"
+[
+	camera_id(integer) : "Camera ID" : 0
+	velocity(vector) : "Velocity (Units per Second)" : "0 0 0"
+	avelocity(vector) : "Angular Velocity (Degrees per Second)" : "0 0 0"
+]
+
 @PointClass size(-16 -16 -32, 16 16 56) base(SpawnLimits, Item, Angles) color(107 29 20) model("models/props/teleporter.mdl") =  func_teleporter_entrance : "Teleporter Entrance"
 [
 	target(target_destination) : "Destination"
@@ -448,6 +455,7 @@
 	spawnflags(Flags) =
 	[
 		1 : "Play Once" : 0
+		2 : "Non-Solid" : 0
 	]
 ]
 
@@ -514,6 +522,7 @@
 @PointClass size(-16 -16 -32, 16 16 56) base(SpawnLimits, Item, Target, Angles) color(107 29 20) model({{ model != Null -> model, {"path":"models/machines/hl_scale/juggernog.mdl"} }}) = perk_juggernog : "Jugger-Nog"
 [
 	model(model) : "Model" : "models/machines/hl_scale/juggernog.mdl"
+	model2(model) : "Second Model"
 	skin(integer) : "Skin" : 0
 	aistatus(string) : "Perk Sting" : ""
 	anim_weapon_time(integer) : "Perk Sting Duration (s)" : 0
@@ -550,6 +559,7 @@
 @PointClass size(-16 -16 -32, 16 16 56) base(SpawnLimits, Item, Target, Angles) color(131 63 148) model({{ model != Null -> model, {"path":"models/machines/hl_scale/flopper.mdl"} }}) = perk_flopper : "PhD Flopper"
 [
 	model(model) : "Model" : "models/machines/hl_scale/flopper.mdl"
+	model2(model) : "Second Model"
 	skin(integer) : "Skin" : 0
 	aistatus(string) : "Perk Sting" : ""
 	anim_weapon_time(integer) : "Perk Sting Duration (s)" : 0
@@ -586,6 +596,7 @@
 @PointClass size(-16 -16 -32, 16 16 40) base(SpawnLimits, Item, Target, Angles) color(214 203 1) model({{ model != Null -> model, {"path":"models/machines/hl_scale/double_tap_2.mdl"} }}) = perk_double : "Double Tap Root Beer"
 [
 	model(model) : "Model" : "models/machines/hl_scale/double_tap_2.mdl"
+	model2(model) : "Second Model"
 	skin(integer) : "Skin" : 0
 	aistatus(string) : "Perk Sting" : ""
 	anim_weapon_time(integer) : "Perk Sting Duration (s)" : 0
@@ -623,6 +634,7 @@
 @PointClass size(-24 -24 -32, 24 24 56) base(SpawnLimits, Item, Target, Angles) color(0 117 58) model({{ model != Null -> model, {"path":"models/machines/hl_scale/speed_cola.mdl"} }}) = perk_speed : "Speed Cola"
 [
 	model(model) : "Model" : "models/machines/hl_scale/speed_cola.mdl"
+	model2(model) : "Second Model"
 	skin(integer) : "Skin" : 0
 	aistatus(string) : "Perk Sting" : ""
 	anim_weapon_time(integer) : "Perk Sting Duration (s)" : 0
@@ -659,6 +671,7 @@
 @PointClass size(-16 -16 -32, 16 16 32) base(SpawnLimits, Item, Target, Angles) color(129 172 254) model({{ model != Null -> model, {"path":"models/machines/hl_scale/quick_revive.mdl"} }}) = perk_revive : "Quick Revive"
 [
 	model(model) : "Model" : "models/machines/hl_scale/quick_revive.mdl"
+	model2(model) : "Second Model"
 	skin(integer) : "Skin" : 0
 	aistatus(string) : "Perk Sting" : ""
 	anim_weapon_time(integer) : "Perk Sting Duration (s)" : 0
@@ -695,6 +708,7 @@
 @PointClass size(-24 -24 -32, 24 24 48) base(SpawnLimits, Item, Target, Angles) color(254 198 65) model({{ model != Null -> model, {"path":"models/machines/hl_scale/staminup.mdl"} }}) = perk_staminup : "Stamin-Up"
 [
 	model(model) : "Model" : "models/machines/hl_scale/staminup.mdl"
+	model2(model) : "Second Model"
 	skin(integer) : "Skin" : 0
 	aistatus(string) : "Perk Sting" : ""
 	anim_weapon_time(integer) : "Perk Sting Duration (s)" : 0
@@ -731,6 +745,7 @@
 @PointClass size(-24 -24 -32, 24 24 56) base(SpawnLimits, Item, Target, Angles) color(0 35 10) model({{ model != Null -> model, {"path":"models/machines/hl_scale/deadshot.mdl"} }}) = perk_deadshot : "Deadshot Daiquiri"
 [
 	model(model) : "Model" : "models/machines/hl_scale/deadshot.mdl"
+	model2(model) : "Second Model"
 	skin(integer) : "Skin" : 0
 	aistatus(string) : "Perk Sting" : ""
 	anim_weapon_time(integer) : "Perk Sting Duration (s)" : 0
@@ -767,6 +782,7 @@
 @PointClass size(-24 -24 -32, 24 24 56) base(SpawnLimits, Item, Target, Angles) color(0 117 58) model({{ model != Null -> model, {"path":"models/machines/hl_scale/mulekick.mdl"} }}) = perk_mule : "Mule Kick"
 [
 	model(model) : "Model" : "models/machines/hl_scale/mulekick.mdl"
+	model2(model) : "Second Model"
 	skin(integer) : "Skin" : 0
 	aistatus(string) : "Perk Sting" : ""
 	anim_weapon_time(integer) : "Perk Sting Duration (s)" : 0
@@ -799,6 +815,43 @@
 	]
 ]
 
+// Electric Cherry
+@PointClass size(-24 -24 -32, 24 24 56) base(SpawnLimits, Item, Target, Angles) color(224 39 48) model({{ model != Null -> model, {"path":"models/machines/hl_scale/cherry.mdl"} }}) = perk_cherry : "Electric Cherry"
+[
+	model(model) : "Model" : "models/machines/hl_scale/cherry.mdl"
+	model2(model) : "Second Model" : "models/machines/hl_scale/cherry$.mdl"
+	skin(integer) : "Skin" : 0
+	aistatus(string) : "Perk Sting" : ""
+	anim_weapon_time(integer) : "Perk Sting Duration (s)" : 0
+	powerup_vo(string) : "Perk Jingle" : ""
+	anim_weapon2_time(integer) : "Perk Jingle Duration (s)" : 0
+	cost(integer) : "Perk Cost (Normal)" : 2000
+	cost2(integer) : "Perk Cost (Co-Op, 0 for no change)" : 0
+	oldmodel(string) : "Player Trigger Sound" : "sounds/machines/perk_drink.wav"
+	weapon2model(string) : "View Model" : "models/machines/v_perk.mdl"
+	weapon_animduration(integer) : "View Model Start Frame" : 0
+	weapon2_animduration(integer) : "View Model End Frame" : 31
+	perk_purchase_limit_solo(integer) : "Maximum amount of uses before leave (solo)" : 0
+	perk_purchase_limit_coop(integer) : "Maximum amount of uses before leave (co-op)" : 0
+	perk_requires_power_solo(integer) : "-1 for Always On, 1 for Power Switch dependency (solo)" : 1
+	perk_requires_power_coop(integer) : "-1 for Always On, 1 for Power Switch dependency (coop)" : 1
+	spawnflags(Flags) =
+	[
+		1: "No Light": 0
+		2: "Red Light" : 0
+		4: "Green Light" : 0
+		8: "Blue Light" : 0
+		16: "Orange Light" : 0
+		32: "Purple Light" : 0
+		64: "Cyan Light" : 0
+		128: "Pink Light" : 0
+		256: "Lime Light" : 0
+		512: "Yellow Light" : 1
+		2048: "Allow Purchase while Prone" : 0
+		4096: "Silent leave (no animation)" : 0
+	]
+]
+
 @PointClass size(-32 -32 -32, 32 32 56) base(SpawnLimits, Item) color(125 196 187) model({{ model != Null -> model, {"path":"models/machines/hl_scale/pap/p_machine.mdl"} }}) =
 	perk_pap : "Pack-A-Punch" 
 [
@@ -823,7 +876,7 @@
 ]
 
 @PointClass size(-24 -24 -32, 24 24 56) base(SpawnLimits, Item) color(0 117 58) model("models/machines/hl_scale/speed_cola.mdl") =
-	perk_random : "Random Perk-a-Cola" 
+	perk_random : "Random Perk-a-Cola"
 [
 	spawnflags(Flags) =
 	[
@@ -835,8 +888,29 @@
 		32: "Enable Stamin-Up" : 1
 		64: "Enable Deadshot Daiquiri" : 1
 		128: "Enable Mule Kick" : 1
+		256: "Enable Electric Cherry" : 1
 	]
 ]
+@PointClass size(-16 -45 -32, 27 47 81) base(SpawnLimits, Item, Angles) color(110 190 190) model({{ model != Null -> model, {"path":"models/machines/hl_scale/fizz/fizz.mdl"} }}) =
+	perk_wunderfizz : "Der Wunderfizz"
+[
+	model(model) : "Model" : "models/machines/hl_scale/fizz/fizz.mdl"
+	cost(integer) : "Cost" : 1500
+	box1(vector) : "Ball Offset" : "4 0 64"
+	spawnflags(Flags) =
+	[
+		1 : "Enable Quick Revive" : 1
+		2 : "Enable Jugger-Nog" : 1
+		4 : "Enable Speed Cola" : 1
+		8 : "Enable Double Tap" : 1
+		16: "Enable PhD Flopper" : 1
+		32: "Enable Stamin-Up" : 1
+		64: "Enable Deadshot Daiquiri" : 1
+		128: "Enable Mule Kick" : 1
+		256: "Enable Electric Cherry" : 1
+	]
+]
+
 //
 // NZP Weapons
 //
@@ -878,6 +952,10 @@
 	model(string) : "Model" : "models/machines/hl_scale/power_switch.mdl"
 	skin(integer) : "Skin" : 0
 	oldmodel(string) : "Activation Sound" : "sounds/machines/power.wav"
+	spawnflags(flags) =
+	[
+		2 : "Start Hidden Until Triggered" : 0
+	]
 ]
 
 @PointClass color(114 224 172) base(SpawnLimits, Angles) model({"path" : model, "skin" : skin}) = place_model : "Place a Model"
@@ -934,6 +1012,10 @@
 		28: "MP5K"
 		29: "Springfield"
 		30: "Ray Gun Mark II"
+		31: "No. 74 ST"
+		32: "M16"
+		33: "Crossbow"
+		34: "Monkey Bomb"
 		27: "Wunderwaffe DG-2"
 		24: "Bowie Knife"
 		25: "Stielhandgranate"
@@ -1014,6 +1096,12 @@
 		59: "Pulverizer (Springfield)"
 		57: "Wunderwaffe DG-3 JZ (Wunderwaffe DG-2)"
 		61: "Porter's Mark II Ray Gun"
+		62: "Monkey Bomb"
+		63: "No. 74 ST"
+		65: "M16"
+		66: "Skullcrusher"
+		67: "Crossbow Explosive Tip"
+		68: "Awful Lawton (Crossbow Explosive Tip)"
 		25: "Bowie Knife"
 		26: "Stielhandgranate"
 		27: "Bouncing Betties"
@@ -1510,9 +1598,19 @@
 		8: "Large (normal)"
 		16: "Start Silent"
 		32: "Not looping"
+		128: "Respect Trigger State"
 	]
 	volume(integer) : "Volume" : 1
 	message(string) : "Ambient Sound"
+]
+
+@PointClass base(SpawnLimits, Target) = trigger_gameover : "Trigger at Game Over"
+[
+	triggerstate(choices) : "Trigger State" : 0 =
+	[
+		0 : "On"
+		1 : "Off"
+	]
 ]
 
 @PointClass base(SpawnLimits, Targetname) = trigger_atroundend : "Trigger at End of Round"
@@ -1562,6 +1660,32 @@
 	[
 		1: "Inactive until Triggered" : 0
 	]
+]
+
+
+@SolidClass base(SpawnLimits) = trigger_bank_deposit : "Bank Deposit"
+[
+	bank_key(string) : "Bank Key" : "" : "Required. Use the same key on deposit and withdrawal brushes to share a balance across maps. Use 1 to 32 letters, digits, underscores or hyphens."
+	deposit_amount(integer) : "Deposit Amount" : 1000
+	max_balance(integer) : "Maximum Balance" : 250000
+	ping_sound(string) : "Ping Sound" : "sounds/misc/bank/ping.wav"
+	deposit_sound(string) : "Deposit Sound" : "sounds/misc/bank/deposit.wav"
+	useprint_color_1(string) : "Prompt Color (RGB, 0 to 1)" : "1 1 1"
+]
+
+@SolidClass base(SpawnLimits) = trigger_bank_withdraw : "Bank Withdrawal"
+[
+	bank_key(string) : "Bank Key" : "" : "Required. Use the same key on deposit and withdrawal brushes to share a balance across maps. Use 1 to 32 letters, digits, underscores or hyphens."
+	withdraw_amount(integer) : "Withdrawal Amount" : 1000
+	withdraw_fee(integer) : "Withdrawal Fee" : 0 : "Deducted from the payout. Must be less than the withdrawal amount."
+	ping_sound(string) : "Ping Sound" : "sounds/misc/bank/ping.wav"
+	withdraw_sound(string) : "Withdrawal Sound" : "sounds/misc/bank/withdraw.wav"
+	useprint_color_1(string) : "Prompt Color (RGB, 0 to 1)" : "1 1 1"
+]
+
+@SolidClass base(SpawnLimits) = trigger_weapon_locker : "Weapon Locker: Stores a weapon and its magazine and reserve ammo. A full loadout swaps the held weapon for the stored weapon. Wonder weapons cannot be stored."
+[
+	locker_key(string) : "Locker Key" : "" : "Required. Use the same key on brushes to share a locker across maps. Use 1 to 32 letters, digits, underscores or hyphens."
 ]
 
 @SolidClass base(SpawnLimits, Trigger) = trigger_stuffcmd : "Trigger: Run CMD on Client (NZP)"
@@ -1645,7 +1769,7 @@
 		8: "Start disabled" : 0
 	]
 ]
-@SolidClass  base(SpawnLimits, Targetname) = trigger_hurt : "Trigger hurt"
+@SolidClass  base(SpawnLimits, Targetname) = trigger_hurt : "Trigger hurt" 
 [
 	dmg(integer) : "Damage" : 5
 	wait(integer) : "Delay before reset"
@@ -1932,4 +2056,25 @@ NOTE: set angle value to 0 if using angles key to rotate mdls"
 [
 	aistatus(string) : "Track name (looks in nzp/tracks/)"
 	cost(integer) : "Track duration (seconds)" : 0
+]
+
+@PointClass base(SpawnLimits, Trigger) = target_inventory : "Apply an inventory update."
+[
+    inventory_key(string) : "Part, phase or recipe ID"
+    inventory_action(choices) : "Update" : "give" =
+    [
+        "give" : "Give part"
+        "phase" : "Set display phase"
+        "reset" : "Reset recipe and return installed parts"
+    ]
+    inventory_value(string) : "New phase value"
+]
+
+@SolidClass base(SpawnLimits, Trigger) = trigger_craft : "Assemble crafting pieces. Fires targets on recipe completion."
+[
+    spawnflags(flags) =
+    [
+        1 : "Accept another recipe after completion" : 0
+    ]
+    inventory_key(string) : "Recipe ID or pool"
 ]

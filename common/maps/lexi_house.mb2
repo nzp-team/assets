@@ -1,0 +1,27 @@
+nzp_mbox2
+
+allow:
+    kar98k
+    kar98k_scoped
+    ptrs-41
+    gewehr
+    m1_garand
+    m1a1_carbine
+    stg-44
+    thompson
+    mp40
+    ppsh-41
+    mp5k
+    double_barreled_shotgun
+    sawed_off_shotgun
+    trenchgun
+    bar
+    fg42
+    mg42
+    357_magnum
+    ballistic_knife
+    panzerschreck
+    ray_gun
+    ray_gun_2
+    m16
+    crossbow
