@@ -6295,7 +6295,7 @@
 {
 "classname" "misc_model"
 "origin" "148 514 56"
-"model" "models/props/barrel_m.mdl"
+"model" "models/props/Barrel_m.mdl"
 "angle" "180"
 }
 // entity 91
@@ -6338,61 +6338,61 @@
 {
 "classname" "misc_model"
 "origin" "232 -832 -60"
-"model" "models/props/barrel_m.mdl"
+"model" "models/props/Barrel_m.mdl"
 }
 // entity 97
 {
 "classname" "misc_model"
 "origin" "232 -804 -60"
-"model" "models/props/barrel_m.mdl"
+"model" "models/props/Barrel_m.mdl"
 }
 // entity 98
 {
 "classname" "misc_model"
 "origin" "204 -804 -60"
-"model" "models/props/barrel_m.mdl"
+"model" "models/props/Barrel_m.mdl"
 }
 // entity 99
 {
 "classname" "misc_model"
 "origin" "204 -832 -60"
-"model" "models/props/barrel_m.mdl"
+"model" "models/props/Barrel_m.mdl"
 }
 // entity 100
 {
 "classname" "misc_model"
 "origin" "232 -832 -20"
-"model" "models/props/barrel_m.mdl"
+"model" "models/props/Barrel_m.mdl"
 }
 // entity 101
 {
 "classname" "misc_model"
 "origin" "232 -804 -20"
-"model" "models/props/barrel_m.mdl"
+"model" "models/props/Barrel_m.mdl"
 }
 // entity 102
 {
 "classname" "misc_model"
 "origin" "204 -804 -20"
-"model" "models/props/barrel_m.mdl"
+"model" "models/props/Barrel_m.mdl"
 }
 // entity 103
 {
 "classname" "misc_model"
 "origin" "204 -832 -20"
-"model" "models/props/barrel_m.mdl"
+"model" "models/props/Barrel_m.mdl"
 }
 // entity 104
 {
 "classname" "misc_model"
 "origin" "456 -836 -64"
-"model" "models/props/barrel_m.mdl"
+"model" "models/props/Barrel_m.mdl"
 }
 // entity 105
 {
 "classname" "misc_model"
 "origin" "472 -812 -64"
-"model" "models/props/barrel_m.mdl"
+"model" "models/props/Barrel_m.mdl"
 }
 // entity 106
 {
@@ -6694,13 +6694,13 @@
 {
 "classname" "misc_model"
 "origin" "-1012 -112 -56"
-"model" "models/props/barrel_m.mdl"
+"model" "models/props/Barrel_m.mdl"
 }
 // entity 149
 {
 "classname" "misc_model"
 "origin" "-996 -88 -56"
-"model" "models/props/barrel_m.mdl"
+"model" "models/props/Barrel_m.mdl"
 }
 // entity 150
 {
@@ -6778,21 +6778,21 @@
 {
 "classname" "misc_model"
 "origin" "-919 337 -56"
-"model" "models/props/barrel_m.mdl"
+"model" "models/props/Barrel_m.mdl"
 "angle" "180"
 }
 // entity 161
 {
 "classname" "misc_model"
 "origin" "-889 335 -56"
-"model" "models/props/barrel_m.mdl"
+"model" "models/props/Barrel_m.mdl"
 "angle" "180"
 }
 // entity 162
 {
 "classname" "misc_model"
 "origin" "-923 364 -56"
-"model" "models/props/barrel_m.mdl"
+"model" "models/props/Barrel_m.mdl"
 "angle" "180"
 }
 // entity 163
@@ -17908,7 +17908,7 @@
 "impulse" "0"
 "origin" "-438 -139 88"
 "targetname" "rad1audio"
-"message" "sounds/lexi/lexi_facilty_radios/lexi_facility_1.wav"
+"message" "sounds/lexi/lexi_facility_radios/lexi_facility_1.wav"
 "_tb_layer" "955"
 }
 // entity 491
@@ -17939,7 +17939,7 @@
 "impulse" "0"
 "origin" "282 604 205"
 "targetname" "rad2audio"
-"message" "sounds/lexi/lexi_facilty_radios/lexi_facility_2.wav"
+"message" "sounds/lexi/lexi_facility_radios/lexi_facility_2.wav"
 "_tb_layer" "955"
 }
 // entity 493
@@ -17970,7 +17970,7 @@
 "impulse" "0"
 "origin" "-1023 -85 -9"
 "targetname" "rad3audio"
-"message" "sounds/lexi/lexi_facilty_radios/lexi_facility_3.wav"
+"message" "sounds/lexi/lexi_facility_radios/lexi_facility_3.wav"
 "_tb_layer" "955"
 }
 // entity 495
