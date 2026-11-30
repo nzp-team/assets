@@ -1,0 +1,4 @@
+hlbsp_args="-chart"
+hlcsg_args=""
+hlvis_args="-full"
+hlrad_args="-extra -blur 0.5"
