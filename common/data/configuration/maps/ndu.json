@@ -1,0 +1,26 @@
+{
+    "gameplay": {
+        "perksacola": 
+        { 
+            "perk_purchase_limit": 4 
+        },
+
+        "powerups": 
+        {
+            "powerup_carpenter": 
+            { 
+                "enabled": false 
+            }
+        },
+
+        "rounds":
+        {
+            "game_over_duration": 23,
+            "sounds":
+            {
+                "game_start": "sounds/rounds/ndu/splash.wav",
+                "game_over": "sounds/music/ndu/end.wav"
+            }
+        }
+    }
+}

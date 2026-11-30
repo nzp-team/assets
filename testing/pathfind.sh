@@ -112,7 +112,7 @@ function main()
     local bsp
     local i
     local status
-    local failed=0
+    local failed_maps=()
     local config
     local waypoint_directory="$game/nzp/maps"
 
@@ -173,11 +173,20 @@ function main()
             echo "[PASS]: $map"
         else
             echo "[ERROR]: $map failed (exit status $status; see $output/$map.log)"
-            failed=1
+            failed_maps+=("$map")
         fi
     done
 
-    return "$failed"
+    if [[ "${#failed_maps[@]}" -gt 0 ]]; then
+        printf '[ERROR]: Waypoint validation failed for: %s\n' "${failed_maps[*]}"
+        if [[ -n "${GITHUB_STEP_SUMMARY:-}" ]]; then
+            {
+                printf '### Waypoint validation failures\n\n'
+                printf -- '- `%s`\n' "${failed_maps[@]}"
+            } >> "$GITHUB_STEP_SUMMARY"
+        fi
+        return 1
+    fi
 }
 
 main
