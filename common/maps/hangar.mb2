@@ -1,0 +1,31 @@
+nzp_mbox2
+
+allow:
+    crossbow
+    m1911
+    kar98k
+    thompson
+    357_magnum
+    bar
+    browning
+    double_barreled_shotgun
+    fg42
+    gewehr
+    kar98k_scoped
+    m1_garand
+    m1a1_carbine
+    mp40
+    mg42
+    panzerschreck
+    ppsh-41
+    ptrs-41
+    ray_gun
+    sawed_off_shotgun
+    stg-44
+    trenchgun
+    type_100
+    wunderwaffe
+    mp5k
+    springfield
+    m16
+    monkey_bomb
