@@ -8555,15 +8555,6 @@
 ( 552 581 16 ) ( 552 581 24 ) ( 497 595 24 ) NULL [ -0.9659258262890679 0.2588190451025225 0 -9.500244 ] [ 0 0 -1 0 ] 0 1 1
 ( 518 457 24 ) ( 552 581 24 ) ( 552 581 16 ) NULL [ -0.25881904510252257 -0.9659258262890678 0 -8.432983 ] [ 0 0 -1 0 ] 0 1 1
 }
-// brush 4
-{
-( 497 595 24 ) ( 497 595 144 ) ( 464 471 144 ) wall_blue_dark [ -0.25881904510252257 -0.9659258262890678 0 7.5670166 ] [ 0 0 -1 0 ] 0 1 1
-( 472 469 24 ) ( 464 471 24 ) ( 464 471 144 ) NULL [ 0.9659258262890679 -0.2588190451025225 0 9.500244 ] [ 0 0 -1 0 ] 0 1 1
-( 472 469 24 ) ( 505 593 24 ) ( 497 595 24 ) NULL [ 0.25881904510252257 0.9659258262890678 0 8.432983 ] [ -0.9659258262890679 0.2588190451025225 0 -9.500244 ] 255 1 1
-( 497 595 144 ) ( 505 593 144 ) ( 472 469 144 ) NULL [ -0.25881904510252257 -0.9659258262890678 0 -8.432983 ] [ -0.9659258262890679 0.2588190451025225 0 -9.500244 ] 105 1 1
-( 505 593 24 ) ( 505 593 144 ) ( 497 595 144 ) NULL [ -0.9659258262890679 0.2588190451025225 0 -9.500244 ] [ 0 0 -1 0 ] 0 1 1
-( 472 469 144 ) ( 505 593 144 ) ( 505 593 24 ) NULL [ -0.25881904510252257 -0.9659258262890678 0 -8.432983 ] [ 0 0 -1 0 ] 0 1 1
-}
 }
 // entity 246
 {
@@ -8619,6 +8610,134 @@
 }
 // entity 248
 {
+"classname" "func_door"
+"speed" "100"
+"sounds" "0"
+"wait" "4"
+"lip" "8"
+"dmg" "0"
+"health" "0"
+"spawnflags" "0"
+"gamemode_limiter" "0"
+"month_limiter" "0"
+"gamemode_mask" "0"
+"month_mask" "0"
+"targetname" "Floppa"
+// brush 0
+{
+( 497 595 24 ) ( 497 595 144 ) ( 464 471 144 ) wall_blue_dark [ -0.25881904510252257 -0.9659258262890678 0 7.5670166 ] [ 0 0 -1 0 ] 0 1 1
+( 472 469 24 ) ( 464 471 24 ) ( 464 471 144 ) NULL [ 0.9659258262890679 -0.2588190451025225 0 9.500244 ] [ 0 0 -1 0 ] 0 1 1
+( 472 469 24 ) ( 505 593 24 ) ( 497 595 24 ) NULL [ 0.25881904510252257 0.9659258262890678 0 8.432983 ] [ -0.9659258262890679 0.2588190451025225 0 -9.500244 ] 255 1 1
+( 497 595 144 ) ( 505 593 144 ) ( 472 469 144 ) NULL [ -0.25881904510252257 -0.9659258262890678 0 -8.432983 ] [ -0.9659258262890679 0.2588190451025225 0 -9.500244 ] 105 1 1
+( 505 593 24 ) ( 505 593 144 ) ( 497 595 144 ) NULL [ -0.9659258262890679 0.2588190451025225 0 -9.500244 ] [ 0 0 -1 0 ] 0 1 1
+( 472 469 144 ) ( 505 593 144 ) ( 505 593 24 ) NULL [ -0.25881904510252257 -0.9659258262890678 0 -8.432983 ] [ 0 0 -1 0 ] 0 1 1
+}
+}
+// entity 249
+{
+"classname" "func_illusionary"
+// brush 0
+{
+( 111 540 340 ) ( 111 520 340 ) ( 111 520 312 ) blue_wall_dark [ 0 -0.4255319148939072 0 -19.212769 ] [ 0 0 -0.4255319148937593 -50.23404 ] 0 1 1
+( 111 520 340 ) ( 112 520 340 ) ( 112 520 312 ) NULL [ -0.4255319148939779 0 0 -0.9362488 ] [ 0 0 -0.4255319148937593 7.7659607 ] 0 1 1
+( 112 520 312 ) ( 112 540 312 ) ( 111 540 312 ) NULL [ -0.4255319148939779 0 0 -0.9362488 ] [ 0 -0.4255319148939072 0 -0.21276855 ] 0 1 1
+( 111 540 340 ) ( 112 540 340 ) ( 112 520 340 ) NULL [ 0.4255319148939779 0 0 0.9362488 ] [ 0 -0.4255319148939072 0 -0.21276855 ] 0 1 1
+( 112 540 312 ) ( 112 540 340 ) ( 111 540 340 ) NULL [ -0.4255319148939779 0 0 -0.9362488 ] [ 0 0 -0.4255319148937593 7.7659607 ] 0 1 1
+( 112 520 340 ) ( 112 540 340 ) ( 112 540 312 ) NULL [ 0 0.4255319148939072 0 0.21276855 ] [ 0 0 -0.4255319148937593 7.7659607 ] 0 1 1
+}
+// brush 1
+{
+( 111 521 359 ) ( 111 521 340 ) ( 111 540 340 ) blue_wall_dark [ 0 -0.4255319148939072 0 1.7872314 ] [ 0 0 -0.4255319148937593 -24.404251 ] 0 1 1
+( 111 521 359 ) ( 112 521 359 ) ( 112 521 340 ) NULL [ 0.4255319148939779 0 0 0.9362488 ] [ 0 0 -0.4255319148937593 11.595749 ] 0 1 1
+( 112 521 340 ) ( 112 540 340 ) ( 111 540 340 ) NULL [ -0.4255319148939779 0 0 -0.9362488 ] [ 0 -0.4255319148939072 0 -0.21278381 ] 0 1 1
+( 111 540 340 ) ( 112 540 340 ) ( 112 521 359 ) NULL [ 0.4255319148939779 0 0 0.9362488 ] [ 0 -0.30089650263277845 0.30089650263267387 -7.408123 ] 0 1 1
+( 112 521 359 ) ( 112 540 340 ) ( 112 521 340 ) NULL [ 0 0.4255319148939072 0 0.21276855 ] [ 0 0 -0.4255319148937593 11.595749 ] 0 1 1
+}
+// brush 2
+{
+( 111 484 368 ) ( 111 502 349 ) ( 111 521 340 ) blue_wall_dark [ 0 -0.4255319148939072 0 2.7872314 ] [ 0 0 -0.4255319148937593 -19.404251 ] 0 1 1
+( 112 484 368 ) ( 112 502 349 ) ( 111 502 349 ) NULL [ -0.4255319148939779 0 0 -0.9362488 ] [ 0 -0.30089650263277845 0.30089650263267387 -7.408142 ] 0 1 1
+( 112 502 349 ) ( 112 521 340 ) ( 111 521 340 ) NULL [ -0.4255319148939779 0 0 -0.9362488 ] [ 0 -0.3806073153193727 0.19030365765962023 -5.433853 ] 0 1 1
+( 111 502 368 ) ( 112 502 368 ) ( 112 484 368 ) NULL [ 0.4255319148939779 0 0 0.9362488 ] [ 0 -0.4255319148939072 0 -0.21276855 ] 0 1 1
+( 111 521 359 ) ( 112 521 359 ) ( 112 502 368 ) NULL [ 0.4255319148939779 0 0 0.9362488 ] [ 0 -0.3806073153193727 0.19030365765962023 -5.4338684 ] 0 1 1
+( 112 521 340 ) ( 112 521 359 ) ( 111 521 359 ) NULL [ -0.4255319148939779 0 0 -0.9362488 ] [ 0 0 -0.4255319148937593 11.595749 ] 0 1 1
+( 112 502 368 ) ( 112 521 359 ) ( 112 521 340 ) NULL [ 0 0.4255319148939072 0 0.21276855 ] [ 0 0 -0.4255319148937593 11.595749 ] 0 1 1
+}
+// brush 3
+{
+( 111 502 378 ) ( 111 484 378 ) ( 111 484 368 ) blue_wall_dark [ 0 -0.4255319148939072 0 0.78723145 ] [ 0 0 -0.4255319148937593 -19.23404 ] 0 1 1
+( 111 484 378 ) ( 112 484 378 ) ( 112 484 368 ) NULL [ 0.4255319148939779 0 0 0.9362488 ] [ 0 0 -0.4255319148937593 7.7659607 ] 0 1 1
+( 112 484 368 ) ( 112 502 368 ) ( 111 502 368 ) NULL [ -0.4255319148939779 0 0 -0.9362488 ] [ 0 -0.4255319148939072 0 -0.21276855 ] 0 1 1
+( 111 502 378 ) ( 112 502 378 ) ( 112 484 378 ) NULL [ 0.4255319148939779 0 0 0.9362488 ] [ 0 -0.4255319148939072 0 -0.21276855 ] 0 1 1
+( 112 502 368 ) ( 112 502 378 ) ( 111 502 378 ) NULL [ -0.4255319148939779 0 0 -0.9362488 ] [ 0 0 -0.4255319148937593 7.7659607 ] 0 1 1
+( 112 484 378 ) ( 112 502 378 ) ( 112 502 368 ) NULL [ 0 0.4255319148939072 0 0.21276855 ] [ 0 0 -0.4255319148937593 7.7659607 ] 0 1 1
+}
+// brush 4
+{
+( 111 502 406 ) ( 111 484 387 ) ( 111 484 378 ) blue_wall_dark [ 0 -0.4255319148939072 0 -0.21276855 ] [ 0 0 -0.4255319148937593 -6.2340546 ] 0 1 1
+( 111 484 387 ) ( 112 484 387 ) ( 112 484 378 ) NULL [ 0.4255319148939779 0 0 0.9362488 ] [ 0 0 -0.4255319148937593 7.7659607 ] 0 1 1
+( 111 502 406 ) ( 112 502 406 ) ( 112 484 387 ) NULL [ 0.4255319148939779 0 0 0.9362488 ] [ 0 -0.30089650263277845 -0.30089650263267387 -10.901123 ] 0 1 1
+( 112 484 378 ) ( 112 502 378 ) ( 111 502 378 ) NULL [ -0.4255319148939779 0 0 -0.9362488 ] [ 0 -0.4255319148939072 0 -0.21276855 ] 0 1 1
+( 112 502 378 ) ( 112 502 406 ) ( 111 502 406 ) NULL [ -0.4255319148939779 0 0 -0.9362488 ] [ 0 0 -0.4255319148937593 7.7659607 ] 0 1 1
+( 112 484 387 ) ( 112 502 406 ) ( 112 502 378 ) NULL [ 0 0.4255319148939072 0 0.21276855 ] [ 0 0 -0.4255319148937593 7.7659454 ] 0 1 1
+}
+// brush 5
+{
+( 111 521 406 ) ( 111 502 406 ) ( 111 502 387 ) blue_wall_dark [ 0 -0.4255319148939072 0 -0.21276855 ] [ 0 0 -0.4255319148937593 7.7659607 ] 0 1 1
+( 111 502 406 ) ( 112 502 406 ) ( 112 502 387 ) NULL [ 0.4255319148939779 0 0 0.9362488 ] [ 0 0 -0.4255319148937593 7.7659607 ] 0 1 1
+( 112 502 387 ) ( 112 521 387 ) ( 111 521 387 ) NULL [ -0.4255319148939779 0 0 -0.9362488 ] [ 0 -0.4255319148939072 0 -0.21276855 ] 0 1 1
+( 111 521 406 ) ( 112 521 406 ) ( 112 502 406 ) NULL [ 0.4255319148939779 0 0 0.9362488 ] [ 0 -0.4255319148939072 0 -0.21276855 ] 0 1 1
+( 112 521 387 ) ( 112 521 406 ) ( 111 521 406 ) NULL [ -0.4255319148939779 0 0 -0.9362488 ] [ 0 0 -0.4255319148937593 7.7659607 ] 0 1 1
+( 112 502 406 ) ( 112 521 406 ) ( 112 521 387 ) NULL [ 0 0.4255319148939072 0 0.21276855 ] [ 0 0 -0.4255319148937593 7.7659607 ] 0 1 1
+}
+// brush 6
+{
+( 111 540 387 ) ( 111 521 406 ) ( 111 521 378 ) blue_wall_dark [ 0 -0.4255319148939072 0 -6.2127686 ] [ 0 0 -0.4255319148937593 -11.234055 ] 0 1 1
+( 111 521 406 ) ( 112 521 406 ) ( 112 521 378 ) NULL [ 0.4255319148939779 0 0 0.9362488 ] [ 0 0 -0.4255319148937593 7.7659607 ] 0 1 1
+( 112 521 378 ) ( 112 540 378 ) ( 111 540 378 ) NULL [ -0.4255319148939779 0 0 -0.9362488 ] [ 0 -0.4255319148939072 0 -0.21278381 ] 0 1 1
+( 111 540 387 ) ( 112 540 387 ) ( 112 521 406 ) NULL [ 0.4255319148939779 0 0 0.9362488 ] [ 0 -0.30089650263277845 0.30089650263267387 -4.7000694 ] 0 1 1
+( 112 540 378 ) ( 112 540 387 ) ( 111 540 387 ) NULL [ -0.4255319148939779 0 0 -0.9362488 ] [ 0 0 -0.4255319148937593 7.7659607 ] 0 1 1
+( 112 521 406 ) ( 112 540 387 ) ( 112 540 378 ) NULL [ 0 0.4255319148939072 0 0.21278381 ] [ 0 0 -0.4255319148937593 7.7659454 ] 0 1 1
+}
+// brush 7
+{
+( 111 520 331 ) ( 111 484 331 ) ( 111 484 312 ) blue_wall_dark [ 0 -0.4255319148939072 0 -19.212769 ] [ 0 0 -0.4255319148937593 -50.23404 ] 0 1 1
+( 111 484 331 ) ( 112 484 331 ) ( 112 484 312 ) NULL [ 0.4255319148939779 0 0 0.9362488 ] [ 0 0 -0.4255319148937593 7.7659607 ] 0 1 1
+( 112 484 312 ) ( 112 520 312 ) ( 111 520 312 ) NULL [ -0.4255319148939779 0 0 -0.9362488 ] [ 0 -0.4255319148939072 0 -0.2127533 ] 0 1 1
+( 111 520 331 ) ( 112 520 331 ) ( 112 484 331 ) NULL [ 0.4255319148939779 0 0 0.9362488 ] [ 0 -0.4255319148939072 0 -0.2127533 ] 0 1 1
+( 112 520 312 ) ( 112 520 331 ) ( 111 520 331 ) NULL [ -0.4255319148939779 0 0 -0.9362488 ] [ 0 0 -0.4255319148937593 7.7659607 ] 0 1 1
+( 112 484 331 ) ( 112 520 331 ) ( 112 520 312 ) NULL [ 0 0.4255319148939072 0 0.2127533 ] [ 0 0 -0.4255319148937593 7.7659607 ] 0 1 1
+}
+}
+// entity 250
+{
+"classname" "info_gameover_camera"
+"camera_id" "1"
+"origin" "-328 -168 216"
+"angles" "0 0 0"
+"velocity" "17.8 0 0"
+"avelocity" "1.3 8.6 0"
+}
+// entity 251
+{
+"classname" "info_gameover_camera"
+"camera_id" "3"
+"origin" "-72 504 152"
+"angles" "0 -90 0"
+"velocity" "0 0 12"
+"avelocity" "3.8 -2 0"
+}
+// entity 252
+{
+"classname" "info_gameover_camera"
+"camera_id" "2"
+"origin" "848 544 88"
+"angles" "0 -90 0"
+"velocity" "0 14 0"
+"avelocity" "0 0 5"
+}
+// entity 253
+{
 "classname" "func_group"
 "_tb_type" "_tb_layer"
 "_tb_name" "Zone Layer"
@@ -8626,7 +8745,7 @@
 "_tb_layer_sort_index" "0"
 "_tb_layer_hidden" "1"
 }
-// entity 249
+// entity 254
 {
 "classname" "spawn_zone"
 "zone_name" "1"
@@ -8653,7 +8772,7 @@
 ( 1216 -32 24 ) ( 1216 -32 25 ) ( 1216 -31 24 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 250
+// entity 255
 {
 "classname" "spawn_zone"
 "zone_name" "2"
@@ -8680,7 +8799,7 @@
 ( 1216 800 24 ) ( 1216 800 25 ) ( 1216 801 24 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 251
+// entity 256
 {
 "classname" "spawn_zone"
 "zone_name" "1alley"
@@ -8698,7 +8817,7 @@
 ( 120 -48 24 ) ( 120 -48 25 ) ( 120 -47 24 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 252
+// entity 257
 {
 "classname" "spawn_zone"
 "zone_name" "2alley"
@@ -8725,7 +8844,7 @@
 ( 112 768 24 ) ( 112 768 25 ) ( 112 769 24 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 253
+// entity 258
 {
 "classname" "spawn_zone"
 "zone_name" "safehouse"
@@ -8760,7 +8879,7 @@
 ( -384 -696 152 ) ( -384 -696 153 ) ( -384 -695 152 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 254
+// entity 259
 {
 "classname" "spawn_zone"
 "zone_name" "power"
@@ -8777,7 +8896,7 @@
 ( -384 216 152 ) ( -384 216 153 ) ( -384 217 152 ) trigger [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 255
+// entity 260
 {
 "classname" "func_group"
 "_tb_type" "_tb_layer"
@@ -8786,7 +8905,7 @@
 "_tb_layer_sort_index" "1"
 "_tb_layer_hidden" "1"
 }
-// entity 256
+// entity 261
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -8797,7 +8916,7 @@
 "angles" "0 -45 0"
 "_tb_layer" "2"
 }
-// entity 257
+// entity 262
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -8807,7 +8926,7 @@
 "model" "models/props/derped/pumpkin_3.mdl"
 "_tb_layer" "2"
 }
-// entity 258
+// entity 263
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -8818,7 +8937,7 @@
 "angles" "0 135 0"
 "_tb_layer" "2"
 }
-// entity 259
+// entity 264
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -8828,7 +8947,7 @@
 "model" "models/props/derped/pumpkin_3.mdl"
 "_tb_layer" "2"
 }
-// entity 260
+// entity 265
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -8838,7 +8957,7 @@
 "model" "models/props/derped/pumpkin_2.mdl"
 "_tb_layer" "2"
 }
-// entity 261
+// entity 266
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -8848,7 +8967,7 @@
 "model" "models/props/derped/pumpkin_1.mdl"
 "_tb_layer" "2"
 }
-// entity 262
+// entity 267
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -8859,7 +8978,7 @@
 "angles" "0 135 0"
 "_tb_layer" "2"
 }
-// entity 263
+// entity 268
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -8869,7 +8988,7 @@
 "model" "models/props/derped/pumpkin_1.mdl"
 "_tb_layer" "2"
 }
-// entity 264
+// entity 269
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -8879,7 +8998,7 @@
 "model" "models/props/derped/pumpkin_1.mdl"
 "_tb_layer" "2"
 }
-// entity 265
+// entity 270
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -8890,7 +9009,7 @@
 "angles" "0 135 0"
 "_tb_layer" "2"
 }
-// entity 266
+// entity 271
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -8901,7 +9020,7 @@
 "angles" "0 135 0"
 "_tb_layer" "2"
 }
-// entity 267
+// entity 272
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -8912,7 +9031,7 @@
 "angles" "0 -150 0"
 "_tb_layer" "2"
 }
-// entity 268
+// entity 273
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -8922,7 +9041,7 @@
 "model" "models/props/derped/pumpkin_3.mdl"
 "_tb_layer" "2"
 }
-// entity 269
+// entity 274
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -8933,7 +9052,7 @@
 "angles" "0 90 0"
 "_tb_layer" "2"
 }
-// entity 270
+// entity 275
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -8944,7 +9063,7 @@
 "angles" "0 165 0"
 "_tb_layer" "2"
 }
-// entity 271
+// entity 276
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -8955,7 +9074,7 @@
 "angles" "0 -45 0"
 "_tb_layer" "2"
 }
-// entity 272
+// entity 277
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -8966,7 +9085,7 @@
 "angles" "0 90 0"
 "_tb_layer" "2"
 }
-// entity 273
+// entity 278
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -8976,7 +9095,7 @@
 "model" "models/props/derped/pumpkin_3.mdl"
 "_tb_layer" "2"
 }
-// entity 274
+// entity 279
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -8987,7 +9106,7 @@
 "angles" "0 135 0"
 "_tb_layer" "2"
 }
-// entity 275
+// entity 280
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -8998,7 +9117,7 @@
 "angles" "0 45 0"
 "_tb_layer" "2"
 }
-// entity 276
+// entity 281
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9009,7 +9128,7 @@
 "angles" "0 135 0"
 "_tb_layer" "2"
 }
-// entity 277
+// entity 282
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9019,7 +9138,7 @@
 "model" "models/props/derped/pumpkin_3.mdl"
 "_tb_layer" "2"
 }
-// entity 278
+// entity 283
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9029,7 +9148,7 @@
 "model" "models/props/derped/pumpkin_2.mdl"
 "_tb_layer" "2"
 }
-// entity 279
+// entity 284
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9039,7 +9158,7 @@
 "model" "models/props/derped/pumpkin_1.mdl"
 "_tb_layer" "2"
 }
-// entity 280
+// entity 285
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9050,7 +9169,7 @@
 "angles" "0 135 0"
 "_tb_layer" "2"
 }
-// entity 281
+// entity 286
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9060,7 +9179,7 @@
 "model" "models/props/derped/pumpkin_3.mdl"
 "_tb_layer" "2"
 }
-// entity 282
+// entity 287
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9071,7 +9190,7 @@
 "angles" "0 135 0"
 "_tb_layer" "2"
 }
-// entity 283
+// entity 288
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9081,7 +9200,7 @@
 "model" "models/props/derped/pumpkin_3.mdl"
 "_tb_layer" "2"
 }
-// entity 284
+// entity 289
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9092,7 +9211,7 @@
 "angles" "0 135 0"
 "_tb_layer" "2"
 }
-// entity 285
+// entity 290
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9102,7 +9221,7 @@
 "model" "models/props/tree_ch.mdl"
 "_tb_layer" "2"
 }
-// entity 286
+// entity 291
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9112,66 +9231,11 @@
 "model" "models/props/tree_ch.mdl"
 "_tb_layer" "2"
 }
-// entity 287
-{
-"classname" "misc_model"
-"gamemode_limiter" "0"
-"month_limiter" "11"
-"spawnflags" "0"
-"origin" "1132 264 52"
-"model" "models/props/jeep_hl.mdl"
-"angles" "0 -90 0"
-"_tb_layer" "2"
-}
-// entity 288
-{
-"classname" "misc_model"
-"gamemode_limiter" "0"
-"month_limiter" "9"
-"spawnflags" "0"
-"origin" "1132 264 52"
-"model" "models/props/jeep_hl.mdl"
-"angles" "0 -90 0"
-"_tb_layer" "2"
-}
-// entity 289
-{
-"classname" "misc_model"
-"gamemode_limiter" "0"
-"month_limiter" "10"
-"spawnflags" "0"
-"origin" "1132 264 52"
-"model" "models/props/jeep_hl.mdl"
-"angles" "0 -90 0"
-"_tb_layer" "2"
-}
-// entity 290
-{
-"classname" "misc_model"
-"gamemode_limiter" "0"
-"month_limiter" "9"
-"spawnflags" "0"
-"origin" "1132 264 52"
-"model" "models/props/jeep_hl.mdl"
-"angles" "0 -90 0"
-"_tb_layer" "2"
-}
-// entity 291
-{
-"classname" "misc_model"
-"gamemode_limiter" "0"
-"month_limiter" "8"
-"spawnflags" "0"
-"origin" "1132 264 52"
-"model" "models/props/jeep_hl.mdl"
-"angles" "0 -90 0"
-"_tb_layer" "2"
-}
 // entity 292
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
-"month_limiter" "7"
+"month_limiter" "11"
 "spawnflags" "0"
 "origin" "1132 264 52"
 "model" "models/props/jeep_hl.mdl"
@@ -9182,7 +9246,7 @@
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
-"month_limiter" "6"
+"month_limiter" "9"
 "spawnflags" "0"
 "origin" "1132 264 52"
 "model" "models/props/jeep_hl.mdl"
@@ -9193,7 +9257,7 @@
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
-"month_limiter" "5"
+"month_limiter" "10"
 "spawnflags" "0"
 "origin" "1132 264 52"
 "model" "models/props/jeep_hl.mdl"
@@ -9204,7 +9268,7 @@
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
-"month_limiter" "4"
+"month_limiter" "9"
 "spawnflags" "0"
 "origin" "1132 264 52"
 "model" "models/props/jeep_hl.mdl"
@@ -9215,7 +9279,7 @@
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
-"month_limiter" "3"
+"month_limiter" "8"
 "spawnflags" "0"
 "origin" "1132 264 52"
 "model" "models/props/jeep_hl.mdl"
@@ -9226,7 +9290,7 @@
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
-"month_limiter" "2"
+"month_limiter" "7"
 "spawnflags" "0"
 "origin" "1132 264 52"
 "model" "models/props/jeep_hl.mdl"
@@ -9237,62 +9301,62 @@
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
-"month_limiter" "11"
+"month_limiter" "6"
 "spawnflags" "0"
-"origin" "1168 336 56"
-"model" "models/props/shelf.mdl"
-"angles" "0 -165 0"
+"origin" "1132 264 52"
+"model" "models/props/jeep_hl.mdl"
+"angles" "0 -90 0"
 "_tb_layer" "2"
 }
 // entity 299
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
-"month_limiter" "9"
+"month_limiter" "5"
 "spawnflags" "0"
-"origin" "1168 336 56"
-"model" "models/props/shelf.mdl"
-"angles" "0 -165 0"
+"origin" "1132 264 52"
+"model" "models/props/jeep_hl.mdl"
+"angles" "0 -90 0"
 "_tb_layer" "2"
 }
 // entity 300
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
-"month_limiter" "10"
+"month_limiter" "4"
 "spawnflags" "0"
-"origin" "1168 336 56"
-"model" "models/props/shelf.mdl"
-"angles" "0 -165 0"
+"origin" "1132 264 52"
+"model" "models/props/jeep_hl.mdl"
+"angles" "0 -90 0"
 "_tb_layer" "2"
 }
 // entity 301
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
-"month_limiter" "9"
+"month_limiter" "3"
 "spawnflags" "0"
-"origin" "1168 336 56"
-"model" "models/props/shelf.mdl"
-"angles" "0 -165 0"
+"origin" "1132 264 52"
+"model" "models/props/jeep_hl.mdl"
+"angles" "0 -90 0"
 "_tb_layer" "2"
 }
 // entity 302
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
-"month_limiter" "8"
+"month_limiter" "2"
 "spawnflags" "0"
-"origin" "1168 336 56"
-"model" "models/props/shelf.mdl"
-"angles" "0 -165 0"
+"origin" "1132 264 52"
+"model" "models/props/jeep_hl.mdl"
+"angles" "0 -90 0"
 "_tb_layer" "2"
 }
 // entity 303
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
-"month_limiter" "7"
+"month_limiter" "11"
 "spawnflags" "0"
 "origin" "1168 336 56"
 "model" "models/props/shelf.mdl"
@@ -9303,7 +9367,7 @@
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
-"month_limiter" "6"
+"month_limiter" "9"
 "spawnflags" "0"
 "origin" "1168 336 56"
 "model" "models/props/shelf.mdl"
@@ -9314,7 +9378,7 @@
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
-"month_limiter" "5"
+"month_limiter" "10"
 "spawnflags" "0"
 "origin" "1168 336 56"
 "model" "models/props/shelf.mdl"
@@ -9325,7 +9389,7 @@
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
-"month_limiter" "4"
+"month_limiter" "9"
 "spawnflags" "0"
 "origin" "1168 336 56"
 "model" "models/props/shelf.mdl"
@@ -9336,7 +9400,7 @@
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
-"month_limiter" "3"
+"month_limiter" "8"
 "spawnflags" "0"
 "origin" "1168 336 56"
 "model" "models/props/shelf.mdl"
@@ -9347,7 +9411,7 @@
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
-"month_limiter" "2"
+"month_limiter" "7"
 "spawnflags" "0"
 "origin" "1168 336 56"
 "model" "models/props/shelf.mdl"
@@ -9355,6 +9419,61 @@
 "_tb_layer" "2"
 }
 // entity 309
+{
+"classname" "misc_model"
+"gamemode_limiter" "0"
+"month_limiter" "6"
+"spawnflags" "0"
+"origin" "1168 336 56"
+"model" "models/props/shelf.mdl"
+"angles" "0 -165 0"
+"_tb_layer" "2"
+}
+// entity 310
+{
+"classname" "misc_model"
+"gamemode_limiter" "0"
+"month_limiter" "5"
+"spawnflags" "0"
+"origin" "1168 336 56"
+"model" "models/props/shelf.mdl"
+"angles" "0 -165 0"
+"_tb_layer" "2"
+}
+// entity 311
+{
+"classname" "misc_model"
+"gamemode_limiter" "0"
+"month_limiter" "4"
+"spawnflags" "0"
+"origin" "1168 336 56"
+"model" "models/props/shelf.mdl"
+"angles" "0 -165 0"
+"_tb_layer" "2"
+}
+// entity 312
+{
+"classname" "misc_model"
+"gamemode_limiter" "0"
+"month_limiter" "3"
+"spawnflags" "0"
+"origin" "1168 336 56"
+"model" "models/props/shelf.mdl"
+"angles" "0 -165 0"
+"_tb_layer" "2"
+}
+// entity 313
+{
+"classname" "misc_model"
+"gamemode_limiter" "0"
+"month_limiter" "2"
+"spawnflags" "0"
+"origin" "1168 336 56"
+"model" "models/props/shelf.mdl"
+"angles" "0 -165 0"
+"_tb_layer" "2"
+}
+// entity 314
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9367,7 +9486,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 310
+// entity 315
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9380,7 +9499,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 311
+// entity 316
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9393,7 +9512,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 312
+// entity 317
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9406,7 +9525,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 313
+// entity 318
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9419,7 +9538,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 314
+// entity 319
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9432,7 +9551,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 315
+// entity 320
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9445,7 +9564,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 316
+// entity 321
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9458,7 +9577,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 317
+// entity 322
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9471,7 +9590,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 318
+// entity 323
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9484,7 +9603,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 319
+// entity 324
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9497,7 +9616,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 320
+// entity 325
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9510,7 +9629,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 321
+// entity 326
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9523,7 +9642,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 322
+// entity 327
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9536,7 +9655,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 323
+// entity 328
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9549,7 +9668,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 324
+// entity 329
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9562,7 +9681,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 325
+// entity 330
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9575,7 +9694,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 326
+// entity 331
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9588,7 +9707,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 327
+// entity 332
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9601,7 +9720,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 328
+// entity 333
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9614,7 +9733,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 329
+// entity 334
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9627,7 +9746,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 330
+// entity 335
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9640,7 +9759,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 331
+// entity 336
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9653,7 +9772,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 332
+// entity 337
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9666,7 +9785,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 333
+// entity 338
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9679,7 +9798,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 334
+// entity 339
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9692,7 +9811,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 335
+// entity 340
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9705,7 +9824,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 336
+// entity 341
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9718,7 +9837,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 337
+// entity 342
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9731,7 +9850,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 338
+// entity 343
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9744,7 +9863,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 339
+// entity 344
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9757,7 +9876,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 340
+// entity 345
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9770,7 +9889,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 341
+// entity 346
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9783,7 +9902,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 342
+// entity 347
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9796,7 +9915,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 343
+// entity 348
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9809,7 +9928,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 344
+// entity 349
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9822,7 +9941,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 345
+// entity 350
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9835,7 +9954,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 346
+// entity 351
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9848,7 +9967,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 347
+// entity 352
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9861,7 +9980,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 348
+// entity 353
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9874,7 +9993,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 349
+// entity 354
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9887,7 +10006,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 350
+// entity 355
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9900,7 +10019,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 351
+// entity 356
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9913,7 +10032,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 352
+// entity 357
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9926,7 +10045,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 353
+// entity 358
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9939,7 +10058,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 354
+// entity 359
 {
 "classname" "misc_model"
 "gamemode_limiter" "0"
@@ -9952,7 +10071,7 @@
 "targetname" "snow_ents"
 "_tb_layer" "2"
 }
-// entity 355
+// entity 360
 {
 "classname" "func_group"
 "_tb_type" "_tb_layer"
@@ -10051,7 +10170,7 @@
 ( -112 -688 108 ) ( -112 -688 109 ) ( -112 -687 108 ) SKIP [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 356
+// entity 361
 {
 "classname" "func_group"
 "_tb_type" "_tb_layer"
@@ -10059,7 +10178,7 @@
 "_tb_id" "4"
 "_tb_layer_sort_index" "3"
 }
-// entity 357
+// entity 362
 {
 "classname" "trigger_multiple"
 "wait" "-1"
@@ -10080,7 +10199,7 @@
 ( 1068 -208 150 ) ( 1068 -208 151 ) ( 1068 -207 150 ) trigger [ 0 1 0 0 ] [ 0 0 -1 6 ] 0 1 1
 }
 }
-// entity 358
+// entity 363
 {
 "classname" "func_illusionary"
 "rendermode" "4"
@@ -10101,7 +10220,7 @@
 ( 408 -381 320 ) ( 408 -376 288 ) ( 408 -392 288 ) der_riese_metal [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 359
+// entity 364
 {
 "classname" "light_spot"
 "origin" "392 -384 268"
@@ -10117,7 +10236,7 @@
 "aistatus" "m"
 "_tb_layer" "4"
 }
-// entity 360
+// entity 365
 {
 "classname" "trigger_multiple"
 "wait" "-1"
@@ -10138,7 +10257,7 @@
 ( 1068 -216 150 ) ( 1068 -216 151 ) ( 1068 -215 150 ) trigger [ 0 1 0 8 ] [ 0 0 -1 6 ] 0 1 1
 }
 }
-// entity 361
+// entity 366
 {
 "classname" "light_spot"
 "origin" "672 -512 260"
@@ -10154,7 +10273,7 @@
 "aistatus" "m"
 "_tb_layer" "4"
 }
-// entity 362
+// entity 367
 {
 "classname" "func_illusionary"
 "rendermode" "4"
@@ -10175,7 +10294,7 @@
 ( 688 -509 312 ) ( 688 -504 280 ) ( 688 -520 280 ) der_riese_metal [ 0 1 0 0 ] [ 0 0 -1 -8 ] 0 1 1
 }
 }
-// entity 363
+// entity 368
 {
 "classname" "light_spot"
 "origin" "824 -128 260"
@@ -10191,7 +10310,7 @@
 "aistatus" "m"
 "_tb_layer" "4"
 }
-// entity 364
+// entity 369
 {
 "classname" "func_illusionary"
 "rendermode" "4"
@@ -10212,7 +10331,7 @@
 ( 840 -125 312 ) ( 840 -120 280 ) ( 840 -136 280 ) der_riese_metal [ 0 1 0 0 ] [ 0 0 -1 -8 ] 0 1 1
 }
 }
-// entity 365
+// entity 370
 {
 "classname" "light_spot"
 "origin" "1080 -256 268"
@@ -10228,7 +10347,7 @@
 "aistatus" "m"
 "_tb_layer" "4"
 }
-// entity 366
+// entity 371
 {
 "classname" "func_illusionary"
 "rendermode" "4"
@@ -10249,7 +10368,7 @@
 ( 1096 -253 320 ) ( 1096 -248 288 ) ( 1096 -264 288 ) der_riese_metal [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 367
+// entity 372
 {
 "classname" "light_spot"
 "origin" "392 448 268"
@@ -10265,7 +10384,7 @@
 "aistatus" "m"
 "_tb_layer" "4"
 }
-// entity 368
+// entity 373
 {
 "classname" "func_illusionary"
 "rendermode" "4"
@@ -10286,7 +10405,7 @@
 ( 408 451 320 ) ( 408 456 288 ) ( 408 440 288 ) der_riese_metal [ 0 1 0 -64 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 369
+// entity 374
 {
 "classname" "light_spot"
 "origin" "520 576 268"
@@ -10302,7 +10421,7 @@
 "aistatus" "m"
 "_tb_layer" "4"
 }
-// entity 370
+// entity 375
 {
 "classname" "func_illusionary"
 "rendermode" "4"
@@ -10323,7 +10442,7 @@
 ( 536 579 320 ) ( 536 584 288 ) ( 536 568 288 ) der_riese_metal [ 0 1 0 -64 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 371
+// entity 376
 {
 "classname" "light_spot"
 "origin" "672 320 260"
@@ -10339,7 +10458,7 @@
 "aistatus" "m"
 "_tb_layer" "4"
 }
-// entity 372
+// entity 377
 {
 "classname" "func_illusionary"
 "rendermode" "4"
@@ -10360,7 +10479,7 @@
 ( 688 323 312 ) ( 688 328 280 ) ( 688 312 280 ) der_riese_metal [ 0 1 0 64 ] [ 0 0 -1 -8 ] 0 1 1
 }
 }
-// entity 373
+// entity 378
 {
 "classname" "light_spot"
 "origin" "952 448 268"
@@ -10376,7 +10495,7 @@
 "aistatus" "m"
 "_tb_layer" "4"
 }
-// entity 374
+// entity 379
 {
 "classname" "func_illusionary"
 "rendermode" "4"
@@ -10397,7 +10516,7 @@
 ( 968 451 320 ) ( 968 456 288 ) ( 968 440 288 ) der_riese_metal [ 0 1 0 -64 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 375
+// entity 380
 {
 "classname" "light_spot"
 "origin" "1080 576 268"
@@ -10413,7 +10532,7 @@
 "aistatus" "m"
 "_tb_layer" "4"
 }
-// entity 376
+// entity 381
 {
 "classname" "func_illusionary"
 "rendermode" "4"
@@ -10434,7 +10553,7 @@
 ( 1096 579 320 ) ( 1096 584 288 ) ( 1096 568 288 ) der_riese_metal [ 0 1 0 -64 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 377
+// entity 382
 {
 "classname" "light_spot"
 "origin" "824 704 260"
@@ -10450,7 +10569,7 @@
 "aistatus" "m"
 "_tb_layer" "4"
 }
-// entity 378
+// entity 383
 {
 "classname" "func_illusionary"
 "rendermode" "4"
@@ -10471,7 +10590,7 @@
 ( 840 707 312 ) ( 840 712 280 ) ( 840 696 280 ) der_riese_metal [ 0 1 0 -64 ] [ 0 0 -1 -8 ] 0 1 1
 }
 }
-// entity 379
+// entity 384
 {
 "classname" "func_illusionary"
 "rendermode" "4"
@@ -10492,7 +10611,7 @@
 ( 96 -592 272 ) ( 96 -592 304 ) ( 91 -581 304 ) der_riese_metal [ -0.40841424246571184 0.898511333424569 0 102.60723 ] [ 0 0 -1 0 ] 2.1210964 2 2
 }
 }
-// entity 380
+// entity 385
 {
 "classname" "light_spot"
 "origin" "64 -592 252"
@@ -10508,7 +10627,7 @@
 "aistatus" "m"
 "_tb_layer" "4"
 }
-// entity 381
+// entity 386
 {
 "classname" "light_spot"
 "origin" "96 -592 252"
@@ -10524,7 +10643,7 @@
 "aistatus" "m"
 "_tb_layer" "4"
 }
-// entity 382
+// entity 387
 {
 "classname" "light_spot"
 "origin" "-12 208 252"
@@ -10540,7 +10659,7 @@
 "aistatus" "m"
 "_tb_layer" "4"
 }
-// entity 383
+// entity 388
 {
 "classname" "light_spot"
 "origin" "-44 208 252"
@@ -10556,7 +10675,7 @@
 "aistatus" "m"
 "_tb_layer" "4"
 }
-// entity 384
+// entity 389
 {
 "classname" "light_spot"
 "origin" "100 780 252"
@@ -10572,7 +10691,7 @@
 "aistatus" "m"
 "_tb_layer" "4"
 }
-// entity 385
+// entity 390
 {
 "classname" "light_spot"
 "origin" "68 780 252"
@@ -10588,7 +10707,7 @@
 "aistatus" "m"
 "_tb_layer" "4"
 }
-// entity 386
+// entity 391
 {
 "classname" "func_illusionary"
 "rendermode" "4"
@@ -10609,7 +10728,7 @@
 ( 100 780 272 ) ( 100 780 304 ) ( 95 791 304 ) der_riese_metal [ -0.40841424246571184 0.898511333424569 0 -0.95474243 ] [ 0 0 -1 0 ] 2.1210964 2 2
 }
 }
-// entity 387
+// entity 392
 {
 "classname" "func_illusionary"
 "rendermode" "4"
@@ -10630,7 +10749,7 @@
 ( -12 208 272 ) ( -12 208 304 ) ( -17 219 304 ) der_riese_metal [ -0.40841424246571184 0.898511333424569 0 -22.851677 ] [ 0 0 -1 0 ] 2.1210964 2 2
 }
 }
-// entity 388
+// entity 393
 {
 "classname" "place_model"
 "model" "models/props/rebar.mdl"
@@ -10640,7 +10759,7 @@
 "origin" "-250 -212 236"
 "_tb_layer" "4"
 }
-// entity 389
+// entity 394
 {
 "classname" "place_model"
 "model" "models/props/rebar.mdl"
@@ -10650,7 +10769,7 @@
 "origin" "-248 -132 184"
 "_tb_layer" "4"
 }
-// entity 390
+// entity 395
 {
 "classname" "place_model"
 "model" "models/props/rebar.mdl"
@@ -10660,7 +10779,7 @@
 "origin" "-390 206 216"
 "_tb_layer" "4"
 }
-// entity 391
+// entity 396
 {
 "classname" "place_model"
 "model" "models/props/rebar.mdl"
@@ -10670,7 +10789,7 @@
 "origin" "-392 340 204"
 "_tb_layer" "4"
 }
-// entity 392
+// entity 397
 {
 "classname" "func_illusionary"
 "rendermode" "4"
@@ -10686,7 +10805,7 @@
 ( -318 -18 352 ) ( -318 -18 353 ) ( -318 -17 352 ) wall_yel_dark [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 393
+// entity 398
 {
 "classname" "func_illusionary"
 "rendermode" "4"
@@ -10702,7 +10821,7 @@
 ( -318 -18 352 ) ( -318 -18 353 ) ( -318 -17 352 ) wall_yel_dark [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
 }
-// entity 394
+// entity 399
 {
 "classname" "func_illusionary"
 "rendermode" "4"
@@ -10718,7 +10837,7 @@
 ( -566 -170 320 ) ( -566 -170 321 ) ( -566 -169 320 ) wall_yel_dark [ 0 1 0 24 ] [ 0 0 -1 -32 ] 0 1 1
 }
 }
-// entity 395
+// entity 400
 {
 "classname" "func_illusionary"
 "rendermode" "4"
@@ -10734,7 +10853,7 @@
 ( -496 -72 318 ) ( -496 -73 318 ) ( -496 -72 319 ) wall_yel_dark [ 7.044813998280222e-16 -1 0 -8 ] [ 0 0 -1 -32 ] 0 1 1
 }
 }
-// entity 396
+// entity 401
 {
 "classname" "func_illusionary"
 "rendermode" "4"
